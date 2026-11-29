@@ -198585,13 +198585,26 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Goulburn_Airport",
       "generated_at": "2026-11-28T02:40:44+00:00"
+    },
+    {
+      "title": "Garden of BanBan",
+      "filename": "Garden_of_BanBan.html",
+      "category": "Game franchises",
+      "source": "https://en.wikipedia.org/wiki/Garden_of_BanBan",
+      "generated_at": "2026-11-29T04:58:43+00:00"
+    },
+    {
+      "title": "Lunner",
+      "filename": "Lunner.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Lunner",
+      "generated_at": "2026-11-29T04:59:22+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|443a443204504604343a5432040992543a30324604362a42320994011d01dcbfdc14|72046310",
-    "Category:Arcade video games": "page|3e3a4040324c044046464803063e3a4040324c0440464648011b01dcc0dcc2dcc0dc07|24067039",
-    "Category:Horror video games": "page|4246444e50324c043846524e32040992543a30324604362a42320994011e01dcbfdc15|6787239",
-    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
+    "Category:Indie games": "page|4846403a2e32044e50464c3a324e011201dcc0dc0a|55801945",
+    "Category:Arcade video games": "page|424644325a0448525c5c40320432582e382a4436324c0306424644325a0448525c5c40320432582e382a4436324c01251001dcc1dcc0dcbddcc1dcc0dc0c|4490637",
+    "Category:Video game franchises": "page|422a4c3a4604482a4c505a010f01dcc1dc08|442588",
     "Category:Mobile games": "page|4e5236463a0438322c324c323e32011201dcc1dc0b|35493474"
   }
 }
