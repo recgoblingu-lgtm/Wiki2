@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hash collision - Wiki2</title>
+  <meta name="description" content="In computer science, a hash collision or hash clash is when two distinct pieces of data in a hash table share the same hash value. The hash value in this case is derived from a hash function which takes a data input and returns a fixed leng">
+  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Hash_collision.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wiki2">
+  <meta property="og:title" content="Hash collision - Wiki2">
+  <meta property="og:description" content="In computer science, a hash collision or hash clash is when two distinct pieces of data in a hash table share the same hash value. The hash value in this case is derived from a hash function which takes a data input and returns a fixed leng">
+  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Hash_collision.html">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/58/Hash_table_4_1_1_0_0_1_0_LL.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hash collision - Wiki2">
+  <meta name="twitter:description" content="In computer science, a hash collision or hash clash is when two distinct pieces of data in a hash table share the same hash value. The hash value in this case is derived from a hash function which takes a data input and returns a fixed leng">
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/5/58/Hash_table_4_1_1_0_0_1_0_LL.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>Wiki2</h2>
+    <a href="../index.html">Main Page</a>
+    <a href="../article.html">Random Page</a>
+    <a href="../index.html#categories">Categories</a>
+    <hr>
+    <h3>WikiTube</h3>
+    <a href="../wiki2ube/">Video Index</a>
+  </div>
+  <div class="content">
+    <h1>Hash collision</h1>
+    <p><b>Hash collision</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+    <p>In computer science, a hash collision or hash clash is when two distinct pieces of data in a hash table share the same hash value. The hash value in this case is derived from a hash function which takes a data input and returns a fixed length of bits.</p>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Hash_table_4_1_1_0_0_1_0_LL.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="Hash collision"><figcaption>Related Wikimedia image</figcaption></figure>
+    <hr>
+    <h2>Background</h2>
+    <p>In computer science , a hash collision or hash clash is when two distinct pieces of data in a hash table share the same hash value. The hash value in this case is derived from a hash function which takes a data input and returns a fixed length of bits. Hash is typically used as a many-to-one function, with the number of potential inputs (size of input domain ) much larger that the number of potential output values (&quot;range&quot;), making collisions inevitable (&quot; pigeonhole principle &quot;). For the cryptographic hash functions (CHFs), the output is a compact representative of particular input value used by data integrity algorithms to operate efficiently using this representative in place of the much larger input data. A collision violates the assumptions of integrity algorithms, so CHFs are designed to make finding a practical collision computationally infeasible (so-called collision resistance ). The typical uses of non-cryptographic hash functions (NCHFs) – like bloom filters , hash tables , count sketches – are less sensitive to collisions, so NCHFs require just the uniform distribution and avalanche properties. Still, collision resistance is an additional feature that is useful against hash flooding attacks; simple NCHFs, like the cyclic redundancy check (CRC), have essentially no collision resistance and thus cannot be used with an input open to manipulation by an attacker. Non-cry</p>
+    <hr>
+    <h2>Background</h2>
+    <p>Hash collisions can be unavoidable depending on the number of objects in a set and whether or not the bit string they are mapped to is long enough in length. When there is a set of objects, if is greater than , which in this case is the set of the hash values, a hash collision is guaranteed to occur. Another reason hash collisions are likely at some point in time stems from the idea of the birthday paradox in mathematics. This problem looks at the probability of a set of two randomly chosen people having the same birthday out of number of people. This idea has led to what has been called the birthday attack . The premise of this attack is that it is difficult to find a birthday that specifically matches your birthday or a specific birthday, but the probability of finding a set of any two people with matching birthdays increases the probability greatly. Bad actors can use this approach to make it simpler for them to find hash values that collide with any other hash value – rather than searching for a specific value. The impact of collisions depends on the application. When hash functions and fingerprints are used to identify similar data, such as homologous DNA sequences or similar audio files, the functions are designed so as to maximize the probability of collision between distinct but similar data, using techniques like locality-sensitive hashing . Checksums , on the other ha</p>
+    <hr>
+    <h2>Collision resolution</h2>
+    <p>Since hash collisions are inevitable, hash tables have mechanisms of dealing with them, known as collision resolutions. Two of the most common strategies are open addressing and separate chaining . The cache-conscious collision resolution is another strategy that has been discussed in the past for string hash tables.</p>
+    <hr>
+    <h2>Open addressing</h2>
+    <p>Cells in the hash table are assigned one of three states in this method – occupied, empty, or deleted. If a hash collision occurs, the table will be probed to move the record to an alternate cell that is stated as empty. There are different types of probing that take place when a hash collision happens and this method is implemented. Some types of probing are linear probing , double hashing , and quadratic probing . Open Addressing is also known as closed hashing.</p>
+    <hr>
+    <h2>See also</h2>
+    <ul>
+      <li><a href="Tony_Asher.html">Tony Asher</a></li>
+      <li><a href="Du_kha.html">Duḥkha</a></li>
+      <li><a href="War_Games_John_Paul_Young_song.html">War Games (John Paul Young song)</a></li>
+      <li><a href="Kennebec_County_Maine.html">Kennebec County, Maine</a></li>
+      <li><a href="Byrd_machine.html">Byrd machine</a></li>
+    </ul>
+    <hr>
+    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Hash_collision">Wikimedia article</a></small></p>
+    <p><i>Last edited: November 29, 2026</i></p>
+  </div>
+</div>
+</body>
+</html>
