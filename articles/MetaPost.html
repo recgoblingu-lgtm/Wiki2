@@ -1,60 +1,60 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>MetaPost - Wiki2</title>
-  <meta name="description" content="MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth&#x27;s Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/alge">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/MetaPost.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="MetaPost - Wiki2">
-  <meta property="og:description" content="MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth&#x27;s Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/alge">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/MetaPost.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MetaPost - Wiki2">
-  <meta name="twitter:description" content="MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth&#x27;s Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/alge">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>MetaPost - Wiki2</title>
+<meta content="MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth's Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/alge" name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/MetaPost.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="MetaPost" property="og:title"/>
+<meta content="MetaPost is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/MetaPost.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="MetaPost" name="twitter:title"/>
+<meta content="MetaPost is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>MetaPost</h1>
-    <p><b>MetaPost</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth&#x27;s Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/algebraic description. The language shares Metafont&#x27;s declarative syntax for manipulating lines, curves, points and geometric transformations. However,Metafont is set up to produce fonts, in the form of image files with associated font metric files, whereas MetaPost produces EPS, SVG, or PNG files The output of Metafont consists of the fonts at a fixed resolution in a raster-based format, whereas MetaPost&#x27;s output is vector-based graphics Metafont output is monochrome, whereas MetaPost uses RGB or CMYK colors. The MetaPost language can include text labels on the diagrams, either strings from a specified font, or anything else that can be typeset with TeX. Starting with version 1.8, Metapost allows floating-point arithmetic with 64 bits</p>
-
-    <hr>
-    <h2>Background</h2>
-    <p>MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth &#x27;s Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/algebraic description. The language shares Metafont&#x27;s declarative syntax for manipulating lines, curves, points and geometric transformations. However, Many of the limitations of MetaPost derive from features of Metafont. For instance, MetaPost does not support all features of PostScript . Most notably, paths can have only one segment (so that regions are simply connected ), and regions can be filled only with uniform colours. PostScript level 1 supports tiled patterns and PostScript 3 supports Gouraud shading .</p>
-    <hr>
-    <h2>Availability and usage</h2>
-    <p>MetaPost is distributed with many distributions of the TeX and Metafont framework, for example, it is included in the MiKTeX and the TeX Live distributions. The encapsulated postscript produced by Metapost can be included in LaTeX , ConTeXt , and TeX documents via standard graphics inclusion commands. The encapsulated postscript output can also be used with the PDFTeX engine, thus directly giving PDF . This ability is implemented in ConTeXt and in the LaTeX graphics package, and can be used from plain TeX via the supp-pdf.tex macro file. ConTeXt and LuaTeX supports the inclusion of MetaPost code within the input file. Inclusion of MetaPost code in LaTeX is also possible by using LaTeX-packages, for example gmp or mpgraphics .</p>
-    <hr>
-    <h2>Examples</h2>
-    <p>This is a single file example.mp which when processed by the MetaPost interpreter (via the command mpost on Linux ) produces three eps files example.1 , example.2 , example.3 . These are pictured on the right. The resulting three eps files can be used in TeX via LaTeX &#x27;s \includegraphics command, ConTeXt &#x27;s \externalfigure , Plain TeX&#x27;s \epsfbox command, or (in Plain pdftex) the \convertMPtoPDF command from supp-pdf.tex . To view or print the third diagram, this inclusion is necessary, as the TeX fonts ( Computer Modern ) are not included in the eps files produced by MetaPost by default.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Elettaria_cardamomum.html">Elettaria cardamomum</a></li>
-      <li><a href="AGM_80_Viper.html">AGM-80 Viper</a></li>
-      <li><a href="John_Rushworth.html">John Rushworth</a></li>
-      <li><a href="Piatt_Township_Pennsylvania.html">Piatt Township, Pennsylvania</a></li>
-      <li><a href="MAPS_Aero_Expo.html">MAPS Aero Expo</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/MetaPost">Wikimedia article</a></small></p>
-    <p><i>Last edited: November 29, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>MetaPost</h1>
+<p><b>MetaPost</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth's Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/algebraic description. The language shares Metafont's declarative syntax for manipulating lines, curves, points and geometric transformations. However,Metafont is set up to produce fonts, in the form of image files with associated font metric files, whereas MetaPost produces EPS, SVG, or PNG files The output of Metafont consists of the fonts at a fixed resolution in a raster-based format, whereas MetaPost's output is vector-based graphics Metafont output is monochrome, whereas MetaPost uses RGB or CMYK colors. The MetaPost language can include text labels on the diagrams, either strings from a specified font, or anything else that can be typeset with TeX. Starting with version 1.8, Metapost allows floating-point arithmetic with 64 bits</p>
+<hr/>
+<h2>Background</h2>
+<p>MetaPost refers to both a programming language and the interpreter of the MetaPost programming language. Both are derived from Donald Knuth 's Metafont language and interpreter. MetaPost produces vector graphic diagrams from a geometric/algebraic description. The language shares Metafont's declarative syntax for manipulating lines, curves, points and geometric transformations. However, Many of the limitations of MetaPost derive from features of Metafont. For instance, MetaPost does not support all features of PostScript . Most notably, paths can have only one segment (so that regions are simply connected ), and regions can be filled only with uniform colours. PostScript level 1 supports tiled patterns and PostScript 3 supports Gouraud shading .</p>
+<hr/>
+<h2>Availability and usage</h2>
+<p>MetaPost is distributed with many distributions of the TeX and Metafont framework, for example, it is included in the MiKTeX and the TeX Live distributions. The encapsulated postscript produced by Metapost can be included in LaTeX , ConTeXt , and TeX documents via standard graphics inclusion commands. The encapsulated postscript output can also be used with the PDFTeX engine, thus directly giving PDF . This ability is implemented in ConTeXt and in the LaTeX graphics package, and can be used from plain TeX via the supp-pdf.tex macro file. ConTeXt and LuaTeX supports the inclusion of MetaPost code within the input file. Inclusion of MetaPost code in LaTeX is also possible by using LaTeX-packages, for example gmp or mpgraphics .</p>
+<hr/>
+<h2>Examples</h2>
+<p>This is a single file example.mp which when processed by the MetaPost interpreter (via the command mpost on Linux ) produces three eps files example.1 , example.2 , example.3 . These are pictured on the right. The resulting three eps files can be used in TeX via LaTeX 's \includegraphics command, ConTeXt 's \externalfigure , Plain TeX's \epsfbox command, or (in Plain pdftex) the \convertMPtoPDF command from supp-pdf.tex . To view or print the third diagram, this inclusion is necessary, as the TeX fonts ( Computer Modern ) are not included in the eps files produced by MetaPost by default.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Elettaria_cardamomum.html">Elettaria cardamomum</a></li>
+<li><a href="AGM_80_Viper.html">AGM-80 Viper</a></li>
+<li><a href="John_Rushworth.html">John Rushworth</a></li>
+<li><a href="Piatt_Township_Pennsylvania.html">Piatt Township, Pennsylvania</a></li>
+<li><a href="MAPS_Aero_Expo.html">MAPS Aero Expo</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/MetaPost">Wikimedia article</a></small></p>
+<p><i>Last edited: November 29, 2026</i></p>
+</div>
 </div>
 </body>
 </html>
