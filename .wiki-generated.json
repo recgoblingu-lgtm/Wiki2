@@ -202113,13 +202113,19 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/HMS_Cadiz_(D79)",
       "generated_at": "2026-11-30T12:42:39+00:00"
+    },
+    {
+      "title": "Am I Nima",
+      "filename": "Am_I_Nima.html",
+      "category": "Horror games",
+      "source": "https://en.wikipedia.org/wiki/Am_I_Nima",
+      "generated_at": "2026-12-01T20:56:41+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|383a423a504e52044446042a3a484c3a011401dcbcdcc5dc06|76155525",
+    "Category:Arcade video games": "page|3e3a4040324c044046464803063e3a4040324c0440464648011b01dcc0dcc2dcc0dc07|24067039",
     "Category:Indie games": "page|305244363246444e042a4430043032363244324c2a503204362a422c40324c4e0306305244363246444e040aa4043032363244324c2a503204362a422c40324c4e01252201dcbadcbcdcbedcbcdcbcdc0b|77821168",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Horror video games": "page|4246444e50324c043846524e32040992543a30324604362a42320994011e01dcbfdc15|6787239",
-    "Category:Video game franchises": "page|2e4642482a503a0438324c46011001dcbfdc07|32470667"
+    "Category:Video game franchises": "page|2e4642482a503a0438324c46011001dcbfdc07|32470667",
+    "Category:Mobile games": "page|4e5236463a0438322c324c323e32011201dcc1dc0b|35493474"
   }
 }
