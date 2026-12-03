@@ -202120,12 +202120,21 @@
       "category": "Horror games",
       "source": "https://en.wikipedia.org/wiki/Am_I_Nima",
       "generated_at": "2026-12-01T20:56:41+00:00"
+    },
+    {
+      "title": "MQ Digital",
+      "filename": "MQ_Digital.html",
+      "category": "Streaming services",
+      "source": "https://en.wikipedia.org/wiki/MQ_Digital",
+      "generated_at": "2026-12-03T18:26:18+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|3e3a4040324c044046464803063e3a4040324c0440464648011b01dcc0dcc2dcc0dc07|24067039",
-    "Category:Indie games": "page|305244363246444e042a4430043032363244324c2a503204362a422c40324c4e0306305244363246444e040aa4043032363244324c2a503204362a422c40324c4e01252201dcbadcbcdcbedcbcdcbcdc0b|77821168",
-    "Category:Video game franchises": "page|2e4642482a503a0438324c46011001dcbfdc07|32470667",
-    "Category:Mobile games": "page|4e5236463a0438322c324c323e32011201dcc1dc0b|35493474"
+    "Category:Arcade video games": "page|422a2e3207360450383204302a4c3e042a3632011601dcc1dcc3dcc2dc06|2037499",
+    "Category:Indie games": "page|325846363244324e3a4e07360448324c3a404e044634044c322c3a4c5038012101dcbbdcbddc0a|42698916",
+    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
+    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
   }
 }
