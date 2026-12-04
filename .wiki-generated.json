@@ -202134,11 +202134,34 @@
       "category": "Mobile games",
       "source": "https://en.wikipedia.org/wiki/America's_Next_Top_Model_(video_games)",
       "generated_at": "2026-12-04T09:48:03+00:00"
+    },
+    {
+      "title": "P-47 (video game)",
+      "filename": "P_47_video_game.html",
+      "category": "Classic games",
+      "source": "https://en.wikipedia.org/wiki/P-47_(video_game)",
+      "generated_at": "2026-12-04T18:26:54+00:00"
+    },
+    {
+      "title": "Hungry Shark",
+      "filename": "Hungry_Shark.html",
+      "category": "Mobile games",
+      "source": "https://en.wikipedia.org/wiki/Hungry_Shark",
+      "generated_at": "2026-12-04T18:26:59+00:00"
+    },
+    {
+      "title": "Shape table",
+      "filename": "Shape_table.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Shape_table",
+      "generated_at": "2026-12-04T18:27:16+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4452422a44042a50384032503a2e4e011301dcc1dc0c|6726936",
-    "Category:Indie games": "page|344c325004443a2e32010d01dcc2dc07|40826320",
-    "Category:Video game franchises": "page|3a2e32563a443004302a40320409924e324c3a324e0994011901dcbfdc10|3440294"
+    "Category:Arcade video games": "page|4c2a3a30324c4e0f07010c01dc0b|80748573",
+    "Category:Indie games": "page|384650403a443204423a2a423a040f04073604564c464436044452422c324c012101dcbfdcbee0c1dc09|39724949",
+    "Category:Video game franchises": "page|48402a4432504e3a3032010e01dcc1dc07|72838664",
+    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
 }
