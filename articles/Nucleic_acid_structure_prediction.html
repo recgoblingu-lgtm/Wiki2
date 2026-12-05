@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nucleic acid structure prediction - Wiki2</title>
+  <meta name="description" content="Nucleic acid structure prediction is a computational method to determine secondary and tertiary nucleic acid structure from its sequence. Secondary structure can be predicted from one or several nucleic acid sequences. Tertiary structure ca">
+  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Nucleic_acid_structure_prediction.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wiki2">
+  <meta property="og:title" content="Nucleic acid structure prediction - Wiki2">
+  <meta property="og:description" content="Nucleic acid structure prediction is a computational method to determine secondary and tertiary nucleic acid structure from its sequence. Secondary structure can be predicted from one or several nucleic acid sequences. Tertiary structure ca">
+  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Nucleic_acid_structure_prediction.html">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/7c/TRNA_structure_space.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nucleic acid structure prediction - Wiki2">
+  <meta name="twitter:description" content="Nucleic acid structure prediction is a computational method to determine secondary and tertiary nucleic acid structure from its sequence. Secondary structure can be predicted from one or several nucleic acid sequences. Tertiary structure ca">
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/7/7c/TRNA_structure_space.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>Wiki2</h2>
+    <a href="../index.html">Main Page</a>
+    <a href="../article.html">Random Page</a>
+    <a href="../index.html#categories">Categories</a>
+    <hr>
+    <h3>WikiTube</h3>
+    <a href="../wiki2ube/">Video Index</a>
+  </div>
+  <div class="content">
+    <h1>Nucleic acid structure prediction</h1>
+    <p><b>Nucleic acid structure prediction</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+    <p>Nucleic acid structure prediction is a computational method to determine secondary and tertiary nucleic acid structure from its sequence. Secondary structure can be predicted from one or several nucleic acid sequences. Tertiary structure can be predicted from the sequence, or by comparative modeling.</p>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/TRNA_structure_space.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="TRNA structure space.png"><figcaption>Related Wikimedia image</figcaption></figure>
+    <hr>
+    <h2>Background</h2>
+    <p>Nucleic acid structure prediction is a computational method to determine secondary and tertiary nucleic acid structure from its sequence. Secondary structure can be predicted from one or several nucleic acid sequences. Tertiary structure can be predicted from the sequence, or by comparative modeling (when the structure of a homologous sequence is known). The problem of predicting nucleic acid secondary structure is dependent mainly on base pairing and base stacking interactions; many molecules have several possible three-dimensional structures, so predicting these structures remains out of reach unless obvious sequence and functional similarity to a known class of nucleic acid molecules, such as transfer RNA (tRNA) or microRNA (miRNA), is observed. Many secondary structure prediction methods rely on variations of dynamic programming and therefore are unable to efficiently identify pseudoknots . While the methods are similar, there are slight differences in the approaches to RNA and DNA structure prediction. In vivo , DNA structures are more likely to be duplexes with full complementarity between two strands, while RNA structures are more likely to fold into complex secondary and tertiary structures such as in the ribosome , spliceosome , or transfer RNA . This is partly because the extra oxygen in RNA increases the propensity for hydrogen bonding in the nucleic acid backbone. T</p>
+    <hr>
+    <h2>Single sequence structure prediction</h2>
+    <p>A common problem for researchers working with RNA is to determine the three-dimensional structure of the molecule given only a nucleic acid sequence. However, in the case of RNA much of the final structure is determined by the secondary structure or intra-molecular base pairing interactions of the molecule. This is shown by the high conservation of base pairings across diverse species.</p>
+    <hr>
+    <h2>Thermodynamic models</h2>
+    <p>Secondary structure of small RNA molecules is largely determined by strong, local interactions such as hydrogen bonds and base stacking . Summing the free energy for such interactions should provide an approximation for the stability of a given structure. To predict the folding free energy of a given secondary structure, an empirical nearest-neighbor model is used. In the nearest neighbor model the free energy change for each motif depends on the sequence of the motif and of its closest base-pairs. (The &quot;neighbor&quot; aspect allows for describing the base stacking energy.) The energy of fragments are added together to get the total free energy. The structure with the minimal free energy (MFE) is the most stable. Examples of RNA models include: As of 2020, most software packages default to Turner 2004. A 2020 benchmark shows that Turner 2004 is the worst of the four for RNA-RNA interaction tasks, with the best (Andronescu 2007) outperforming it by 5 pairs. It is known that Langdon 2018 is the best for structure prediction.</p>
+    <hr>
+    <h2>The most stable structure</h2>
+    <p>The simplest way to find the MFE structure would be to generate all possible structures and calculate the free energy for it, but the number of possible structures for a sequence increases exponentially with the length of RNA: number of secondary structures = (1,8), N- number of nucleotides . For longer molecules, the number of possible secondary structures is huge: a sequence of 100 nucleotides has more than 10 possible secondary structures. This calls for smarter methods. Most popular methods for predicting RNA and DNA&#x27;s secondary structure involve dynamic programming . One of the early attempts at predicting RNA secondary structure was made by Ruth Nussinov and co-workers who developed a dynamic programming-based algorithm that maximized the length and number of a series of &quot;blocks&quot; (polynucleotide chains). Each &quot;block&quot; required at least two nucleotides, which reduced the algorithm&#x27;s storage requirements over single base-matching approaches. Nussinov et al. later published an adapted approach with improved performance that increased the RNA size limit to ~1,000 bases by folding increasingly sized subsections while storing the results of prior folds, now known as the Nussinov algorithm . In 1981, Michael Zuker and Patrick Stiegler proposed a refined approach with performance comparable to Nussinov et al.&#x27;s solution but with the additional ability to find also find &quot;suboptimal</p>
+    <hr>
+    <h2>See also</h2>
+    <ul>
+      <li><a href="Erasure_code.html">Erasure code</a></li>
+      <li><a href="Humanist_Canada.html">Humanist Canada</a></li>
+      <li><a href="The_Nome_Trilogy.html">The Nome Trilogy</a></li>
+      <li><a href="Lisa_s_Date_with_Density.html">Lisa&#x27;s Date with Density</a></li>
+      <li><a href="Azurite.html">Azurite</a></li>
+    </ul>
+    <hr>
+    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Nucleic_acid_structure_prediction">Wikimedia article</a></small></p>
+    <p><i>Last edited: December 5, 2026</i></p>
+  </div>
+</div>
+</body>
+</html>
