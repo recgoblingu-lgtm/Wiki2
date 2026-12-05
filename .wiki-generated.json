@@ -202155,13 +202155,26 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Shape_table",
       "generated_at": "2026-12-04T18:27:16+00:00"
+    },
+    {
+      "title": "UK Film Council",
+      "filename": "UK_Film_Council.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/UK_Film_Council",
+      "generated_at": "2026-12-05T01:10:22+00:00"
+    },
+    {
+      "title": "KinitoPET",
+      "filename": "KinitoPET.html",
+      "category": "Indie games",
+      "source": "https://en.wikipedia.org/wiki/KinitoPET",
+      "generated_at": "2026-12-05T01:10:32+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4c2a3a30324c4e0f07010c01dc0b|80748573",
-    "Category:Indie games": "page|384650403a443204423a2a423a040f04073604564c464436044452422c324c012101dcbfdcbee0c1dc09|39724949",
-    "Category:Video game franchises": "page|48402a4432504e3a3032010e01dcc1dc07|72838664",
-    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536",
+    "Category:Arcade video games": "page|4e46443a2e042c402a4e5004422a44011301dcc1dcc1dc06|4902816",
+    "Category:Indie games": "page|422a324e504c460409920f53ae04543a30324604362a42320994011a01dc19|82648066",
+    "Category:Video game franchises": "page|562a4c3a46562a4c32010d01e0c2e007|1304812",
     "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
 }
