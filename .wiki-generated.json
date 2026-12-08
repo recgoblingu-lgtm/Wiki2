@@ -205669,11 +205669,26 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Saddam_Hussein's_novels",
       "generated_at": "2026-12-05T12:44:24+00:00"
+    },
+    {
+      "title": "Javaground",
+      "filename": "Javaground.html",
+      "category": "Mobile games",
+      "source": "https://en.wikipedia.org/wiki/Javaground",
+      "generated_at": "2026-12-08T01:56:00+00:00"
+    },
+    {
+      "title": "Jaber Al-Ahmad Al-Sabah",
+      "filename": "Jaber_Al_Ahmad_Al_Sabah.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Jaber_Al-Ahmad_Al-Sabah",
+      "generated_at": "2026-12-08T01:56:27+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|3e3a4040324c044046464803063e3a4040324c0440464648011b01dcc0dcc2dcc0dc07|24067039",
-    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
-    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788"
+    "Category:Arcade video games": "page|4452422a44042a50384032503a2e4e011301dcc1dc0c|6726936",
+    "Category:Video game franchises": "page|3a2e32563a443004302a40320409924e324c3a324e0994011901dcbfdc10|3440294",
+    "Category:Indie games": "page|2c2a40303a096e4e042c2a4e3a2e4e043a44043230522e2a503a4644042a44300440322a4c443a443601250b01dcbfdcbddcb9dc0b|61501909",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
 }

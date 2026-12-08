@@ -1,63 +1,64 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Bevy (game engine) - Wiki2</title>
-  <meta name="description" content="Bevy is a free and open-source game engine and application framework written in Rust. It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities compo">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Bevy_game_engine.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="Bevy (game engine) - Wiki2">
-  <meta property="og:description" content="Bevy is a free and open-source game engine and application framework written in Rust. It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities compo">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Bevy_game_engine.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bevy_logo.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bevy (game engine) - Wiki2">
-  <meta name="twitter:description" content="Bevy is a free and open-source game engine and application framework written in Rust. It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities compo">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bevy_logo.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>Bevy (game engine) - Wiki2</title>
+<meta content="Bevy is a free and open-source game engine and application framework written in Rust. It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities compo" name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Bevy_game_engine.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="Bevy (game engine)" property="og:title"/>
+<meta content="Bevy (game engine) is an encyclopedia entry in the Game engines collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Bevy_game_engine.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bevy_logo.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Bevy (game engine)" name="twitter:title"/>
+<meta content="Bevy (game engine) is an encyclopedia entry in the Game engines collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bevy_logo.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>Bevy (game engine)</h1>
-    <p><b>Bevy (game engine)</b> is an encyclopedia entry in the <b>Game engines</b> collection.</p>
-    <p>Bevy is a free and open-source game engine and application framework written in Rust. It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities composed from components.</p>
-    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bevy_logo.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="Bevy (game engine)"><figcaption>Related Wikimedia image</figcaption></figure>
-    <hr>
-    <h2>Background</h2>
-    <p>Bevy is a free and open-source game engine and application framework written in Rust . It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities composed from components.</p>
-    <hr>
-    <h2>History</h2>
-    <p>Carter Anderson announced Bevy 0.1 on 10 August 2020, describing it as a data-driven game engine and application framework built in Rust. The software is distributed under either the MIT License or Apache License 2.0.</p>
-    <hr>
-    <h2>Architecture</h2>
-    <p>Bevy is organized around an entity component system. In a 2023 study on offloading physics computation for computer games, Fatih Mustafa Kurt and Bahri Atay Özgövde described Bevy as using a game world and a system scheduler. The game world stores entities, components, and resources, while systems operate on selected entities and components. The study also described Bevy&#x27;s plugin architecture, under which functionality such as rendering and audio can be provided through plugins. A 2025 paper in Proceedings of the ACM on Programming Languages surveyed several open-source ECS frameworks and identified Bevy ECS as a Rust ECS framework developed for the Bevy game engine. The paper discussed Bevy ECS in the context of entity generation, archetype storage, and system scheduling. It noted that Bevy ECS uses generational indexing for entity identifiers, uses an archetype-style component storage strategy, and supports semi-automated scheduling of systems. The paper also discussed how Bevy ECS uses Rust&#x27;s borrowing rules to avoid conflicting concurrent access to component data, and how structural changes such as creating entities or modifying their components can be deferred through buffered commands.</p>
-    <hr>
-    <h2>Use</h2>
-    <p>Bevy has been used in research prototypes and simulation software. Kurt and Özgövde implemented an edge-gaming experiment using Bevy as the game engine and Rapier as the physics engine. Research on agent-based modeling has also used Bevy as a visualization component and has experimented with restructuring simulation logic around Bevy&#x27;s ECS model. A 2024 article in the Journal of Artificial Societies and Social Simulation described Bevy as an open-source, data-driven Rust game engine used in the context of Rust-based agent-based modeling and simulation tools. A 2025 paper on debugging Rust trait errors, published in Proceedings of the ACM on Programming Languages (PLDI), used Bevy as its motivating example and as one of three libraries in its user study. Outside games, the terminal emulator Ratty, released in 2026, uses Bevy to render 3D graphics in the command line. The early prototype for Tiny Glade was built using Bevy. In a 2024 interview with 80 Level , developers Anastasia Opara and Tomasz Stachowiak said they continued using a modified version of Bevy while developing custom rendering solutions for the game.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Westphal.html">Westphal</a></li>
-      <li><a href="KinitoPET.html">KinitoPET</a></li>
-      <li><a href="UK_Film_Council.html">UK Film Council</a></li>
-      <li><a href="Shape_table.html">Shape table</a></li>
-      <li><a href="Hungry_Shark.html">Hungry Shark</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Bevy_(game_engine)">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 5, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>Bevy (game engine)</h1>
+<p><b>Bevy (game engine)</b> is an encyclopedia entry in the <b>Game engines</b> collection.</p>
+<p>Bevy is a free and open-source game engine and application framework written in Rust. It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities composed from components.</p>
+<figure class="article-image"><img alt="Bevy (game engine)" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bevy_logo.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original"/><figcaption>Related Wikimedia image</figcaption></figure>
+<hr/>
+<h2>Background</h2>
+<p>Bevy is a free and open-source game engine and application framework written in Rust . It uses a data-oriented architecture based on an entity component system (ECS), in which behavior is implemented by systems that operate on entities composed from components.</p>
+<hr/>
+<h2>History</h2>
+<p>Carter Anderson announced Bevy 0.1 on 10 August 2020, describing it as a data-driven game engine and application framework built in Rust. The software is distributed under either the MIT License or Apache License 2.0.</p>
+<hr/>
+<h2>Architecture</h2>
+<p>Bevy is organized around an entity component system. In a 2023 study on offloading physics computation for computer games, Fatih Mustafa Kurt and Bahri Atay Özgövde described Bevy as using a game world and a system scheduler. The game world stores entities, components, and resources, while systems operate on selected entities and components. The study also described Bevy's plugin architecture, under which functionality such as rendering and audio can be provided through plugins. A 2025 paper in Proceedings of the ACM on Programming Languages surveyed several open-source ECS frameworks and identified Bevy ECS as a Rust ECS framework developed for the Bevy game engine. The paper discussed Bevy ECS in the context of entity generation, archetype storage, and system scheduling. It noted that Bevy ECS uses generational indexing for entity identifiers, uses an archetype-style component storage strategy, and supports semi-automated scheduling of systems. The paper also discussed how Bevy ECS uses Rust's borrowing rules to avoid conflicting concurrent access to component data, and how structural changes such as creating entities or modifying their components can be deferred through buffered commands.</p>
+<hr/>
+<h2>Use</h2>
+<p>Bevy has been used in research prototypes and simulation software. Kurt and Özgövde implemented an edge-gaming experiment using Bevy as the game engine and Rapier as the physics engine. Research on agent-based modeling has also used Bevy as a visualization component and has experimented with restructuring simulation logic around Bevy's ECS model. A 2024 article in the Journal of Artificial Societies and Social Simulation described Bevy as an open-source, data-driven Rust game engine used in the context of Rust-based agent-based modeling and simulation tools. A 2025 paper on debugging Rust trait errors, published in Proceedings of the ACM on Programming Languages (PLDI), used Bevy as its motivating example and as one of three libraries in its user study. Outside games, the terminal emulator Ratty, released in 2026, uses Bevy to render 3D graphics in the command line. The early prototype for Tiny Glade was built using Bevy. In a 2024 interview with 80 Level , developers Anastasia Opara and Tomasz Stachowiak said they continued using a modified version of Bevy while developing custom rendering solutions for the game.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Westphal.html">Westphal</a></li>
+<li><a href="KinitoPET.html">KinitoPET</a></li>
+<li><a href="UK_Film_Council.html">UK Film Council</a></li>
+<li><a href="Shape_table.html">Shape table</a></li>
+<li><a href="Hungry_Shark.html">Hungry Shark</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Bevy_(game_engine)">Wikimedia article</a></small></p>
+<p><i>Last edited: December 5, 2026</i></p>
+</div>
 </div>
 </body>
 </html>
