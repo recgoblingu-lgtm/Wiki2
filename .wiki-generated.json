@@ -205697,12 +205697,28 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Jabrayil_District",
       "generated_at": "2026-12-08T12:35:31+00:00"
+    },
+    {
+      "title": "Metamorphosis (upcoming video game)",
+      "filename": "Metamorphosis_upcoming_video_game.html",
+      "category": "Horror games",
+      "source": "https://en.wikipedia.org/wiki/Metamorphosis_(upcoming_video_game)",
+      "generated_at": "2026-12-11T04:28:01+00:00"
+    },
+    {
+      "title": "Regina (Dino Crisis)",
+      "filename": "Regina_Dino_Crisis.html",
+      "category": "Horror games",
+      "source": "https://en.wikipedia.org/wiki/Regina_(Dino_Crisis)",
+      "generated_at": "2026-12-11T04:28:14+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4e2a42524c2a3a044e38463046564404543a011601dcbfdcbfdcdc|4067903",
-    "Category:Video game franchises": "page|422a4c54324004544e08042e2a482e4642011501dcbcdc09|446464",
-    "Category:Indie games": "page|2c404646304e502a3a4432300736042e524c4e32044634045038320442464644012301dcb9dcbadc07|57406225",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
+    "Category:Arcade video games": "page|4e504c32325004343a363850324c040f05040f0503064e504c32325004343a363850324c043a3a3a0736040f054c30044e504c3a3e3201251401dcc0dcbbdcc0dcbfdcdcdcc0dc09|3696913",
+    "Category:Video game franchises": "page|48402a4432504e3a3032010e01dcc1dc07|72838664",
+    "Category:Indie games": "page|2e382a4c403a320442524c30324c011201dcbfdc09|39662864",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788",
+    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536"
   }
 }
