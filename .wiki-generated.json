@@ -205718,14 +205718,20 @@
       "category": "Indie games",
       "source": "https://en.wikipedia.org/wiki/Citystate_Metropolis",
       "generated_at": "2026-12-11T21:13:28+00:00"
+    },
+    {
+      "title": "Vaughn Monroe",
+      "filename": "Vaughn_Monroe.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Vaughn_Monroe",
+      "generated_at": "2026-12-15T22:16:28+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4e504c32325004343a363850324c040f05040f0503064e504c32325004343a363850324c043a3a3a0736040f054c30044e504c3a3e3201251401dcc0dcbbdcc0dcbfdcdcdcc0dc09|3696913",
-    "Category:Video game franchises": "page|562a4c4e0409924e324c3a324e0994011101e010|873111",
-    "Category:Indie games": "page|3032444e382a50502a2e3e075a011001dc0f|83671304",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
+    "Category:Arcade video games": "page|504c4636040992543a30324604362a423209940306504c4636040992543a30324604362a4232099401250601dcb5dc14|14461343",
+    "Category:Indie games": "page|32583a40320409920f539104543a30324604362a4232044e324c3a324e0994011f01dc1e|10503",
+    "Category:Video game franchises": "page|2e4642482a503a0438324c46011001dcbfdc07|32470667",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
 }
