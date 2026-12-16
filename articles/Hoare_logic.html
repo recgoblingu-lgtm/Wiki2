@@ -1,63 +1,64 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Hoare logic - Wiki2</title>
-  <meta name="description" content="Hoare logic is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by H">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Hoare_logic.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="Hoare logic - Wiki2">
-  <meta property="og:description" content="Hoare logic is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by H">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Hoare_logic.html">
-  <meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sir_Tony_Hoare_IMG_5125.jpg/960px-Sir_Tony_Hoare_IMG_5125.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hoare logic - Wiki2">
-  <meta name="twitter:description" content="Hoare logic is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by H">
-  <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sir_Tony_Hoare_IMG_5125.jpg/960px-Sir_Tony_Hoare_IMG_5125.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>Hoare logic - Wiki2</title>
+<meta content="Hoare logic is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by H" name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Hoare_logic.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="Hoare logic" property="og:title"/>
+<meta content="Hoare logic is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Hoare_logic.html" property="og:url"/>
+<meta content="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sir_Tony_Hoare_IMG_5125.jpg/960px-Sir_Tony_Hoare_IMG_5125.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Hoare logic" name="twitter:title"/>
+<meta content="Hoare logic is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sir_Tony_Hoare_IMG_5125.jpg/960px-Sir_Tony_Hoare_IMG_5125.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>Hoare logic</h1>
-    <p><b>Hoare logic</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>Hoare logic is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by Hoare and other researchers. The original ideas were seeded by the work of Robert W. Floyd, who had published a similar system for flowcharts.</p>
-    <figure class="article-image"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sir_Tony_Hoare_IMG_5125.jpg/960px-Sir_Tony_Hoare_IMG_5125.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sir Tony Hoare IMG 5125.jpg"><figcaption>Related Wikimedia image</figcaption></figure>
-    <hr>
-    <h2>Background</h2>
-    <p>Hoare logic (also known as Floyd–Hoare logic or Hoare rules ) is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs . It was proposed in 1969 by the British computer scientist and logician Tony Hoare , and subsequently refined by Hoare and other researchers. The original ideas were seeded by the work of Robert W. Floyd , who had published a similar system for flowcharts .</p>
-    <hr>
-    <h2>Hoare triple</h2>
-    <p>The central feature of Hoare logic is the Hoare triple . A triple describes how the execution of a piece of code changes the state of the computation. A Hoare triple is of the form where and are assertions and is a command . is named the precondition and the postcondition : when the precondition is met, executing the command establishes the postcondition. Assertions are formulae in predicate logic . Hoare logic provides axioms and inference rules for all the constructs of a simple imperative programming language . In addition to the rules for the simple language in Hoare&#x27;s original paper, rules for other language constructs have been developed since then by Hoare and many other researchers. There are rules for concurrency , procedures , jumps , and pointers .</p>
-    <hr>
-    <h2>Partial and total correctness</h2>
-    <p>Using standard Hoare logic, only partial correctness can be proven. Total correctness additionally requires termination , which can be proven separately or with an extended version of the While rule. Thus, the intuitive reading of a Hoare triple is: Whenever holds of the state before the execution of , then will hold afterwards, or does not terminate. In the latter case, there is no &quot;after&quot;, so can be any statement at all. Indeed, one can choose to be false to express that does not terminate. &quot;Termination&quot; here and in the rest of this article is meant in the broader sense that computation will eventually be finished, that is, it implies the absence of infinite loops; it does not imply the absence of implementation limit violations (e.g., division by zero), stopping the program prematurely. In his 1969 paper, Hoare used a narrower notion of termination, which also entailed the absence of implementation limit violations, and expressed his preference for the broader notion of termination as it keeps assertions implementation-independent: Another deficiency in the axioms and rules quoted above is that they give no basis for a proof that a program successfully terminates. Failure to terminate may be due to an infinite loop; or it may be due to violation of an implementation-defined limit, for example, the range of numeric operands, the size of storage, or an operating system time li</p>
-    <hr>
-    <h2>Empty statement axiom schema</h2>
-    <p>The empty statement rule asserts that the skip statement does not change the state of the program, thus whatever holds true before skip also holds true afterwards.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Plymouth_Devonport.html">Plymouth Devonport</a></li>
-      <li><a href="Storhaug.html">Storhaug</a></li>
-      <li><a href="USS_Carondelet.html">USS Carondelet</a></li>
-      <li><a href="Color_a_Dinosaur.html">Color a Dinosaur</a></li>
-      <li><a href="Matheson_Fire.html">Matheson Fire</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Hoare_logic">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 16, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>Hoare logic</h1>
+<p><b>Hoare logic</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>Hoare logic is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by Hoare and other researchers. The original ideas were seeded by the work of Robert W. Floyd, who had published a similar system for flowcharts.</p>
+<figure class="article-image"><img alt="Sir Tony Hoare IMG 5125.jpg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sir_Tony_Hoare_IMG_5125.jpg/960px-Sir_Tony_Hoare_IMG_5125.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail"/><figcaption>Related Wikimedia image</figcaption></figure>
+<hr/>
+<h2>Background</h2>
+<p>Hoare logic (also known as Floyd–Hoare logic or Hoare rules ) is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs . It was proposed in 1969 by the British computer scientist and logician Tony Hoare , and subsequently refined by Hoare and other researchers. The original ideas were seeded by the work of Robert W. Floyd , who had published a similar system for flowcharts .</p>
+<hr/>
+<h2>Hoare triple</h2>
+<p>The central feature of Hoare logic is the Hoare triple . A triple describes how the execution of a piece of code changes the state of the computation. A Hoare triple is of the form where and are assertions and is a command . is named the precondition and the postcondition : when the precondition is met, executing the command establishes the postcondition. Assertions are formulae in predicate logic . Hoare logic provides axioms and inference rules for all the constructs of a simple imperative programming language . In addition to the rules for the simple language in Hoare's original paper, rules for other language constructs have been developed since then by Hoare and many other researchers. There are rules for concurrency , procedures , jumps , and pointers .</p>
+<hr/>
+<h2>Partial and total correctness</h2>
+<p>Using standard Hoare logic, only partial correctness can be proven. Total correctness additionally requires termination , which can be proven separately or with an extended version of the While rule. Thus, the intuitive reading of a Hoare triple is: Whenever holds of the state before the execution of , then will hold afterwards, or does not terminate. In the latter case, there is no "after", so can be any statement at all. Indeed, one can choose to be false to express that does not terminate. "Termination" here and in the rest of this article is meant in the broader sense that computation will eventually be finished, that is, it implies the absence of infinite loops; it does not imply the absence of implementation limit violations (e.g., division by zero), stopping the program prematurely. In his 1969 paper, Hoare used a narrower notion of termination, which also entailed the absence of implementation limit violations, and expressed his preference for the broader notion of termination as it keeps assertions implementation-independent: Another deficiency in the axioms and rules quoted above is that they give no basis for a proof that a program successfully terminates. Failure to terminate may be due to an infinite loop; or it may be due to violation of an implementation-defined limit, for example, the range of numeric operands, the size of storage, or an operating system time li</p>
+<hr/>
+<h2>Empty statement axiom schema</h2>
+<p>The empty statement rule asserts that the skip statement does not change the state of the program, thus whatever holds true before skip also holds true afterwards.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Plymouth_Devonport.html">Plymouth Devonport</a></li>
+<li><a href="Storhaug.html">Storhaug</a></li>
+<li><a href="USS_Carondelet.html">USS Carondelet</a></li>
+<li><a href="Color_a_Dinosaur.html">Color a Dinosaur</a></li>
+<li><a href="Matheson_Fire.html">Matheson Fire</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Hoare_logic">Wikimedia article</a></small></p>
+<p><i>Last edited: December 16, 2026</i></p>
+</div>
 </div>
 </body>
 </html>
