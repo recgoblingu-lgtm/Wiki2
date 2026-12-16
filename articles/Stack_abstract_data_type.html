@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stack (abstract data type) - Wiki2</title>
+  <meta name="description" content="In computer science, a stack is an abstract data type that serves as a collection of elements with two main operations:Push, which adds an element to the collection, and Pop, which removes the most recently added element.">
+  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Stack_abstract_data_type.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wiki2">
+  <meta property="og:title" content="Stack (abstract data type) - Wiki2">
+  <meta property="og:description" content="In computer science, a stack is an abstract data type that serves as a collection of elements with two main operations:Push, which adds an element to the collection, and Pop, which removes the most recently added element.">
+  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Stack_abstract_data_type.html">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/1/19/Tallrik_-_Ystad-2018.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stack (abstract data type) - Wiki2">
+  <meta name="twitter:description" content="In computer science, a stack is an abstract data type that serves as a collection of elements with two main operations:Push, which adds an element to the collection, and Pop, which removes the most recently added element.">
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/1/19/Tallrik_-_Ystad-2018.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>Wiki2</h2>
+    <a href="../index.html">Main Page</a>
+    <a href="../article.html">Random Page</a>
+    <a href="../index.html#categories">Categories</a>
+    <hr>
+    <h3>WikiTube</h3>
+    <a href="../wiki2ube/">Video Index</a>
+  </div>
+  <div class="content">
+    <h1>Stack (abstract data type)</h1>
+    <p><b>Stack (abstract data type)</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+    <p>In computer science, a stack is an abstract data type that serves as a collection of elements with two main operations:Push, which adds an element to the collection, and Pop, which removes the most recently added element.</p>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Tallrik_-_Ystad-2018.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="Stack (abstract data type)"><figcaption>Related Wikimedia image</figcaption></figure>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Hewlett-Packard_HP-42S%2C_programmable_calculator_with_RPN_%28combined_from_two_images%2C_cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Hewlett-Packard HP-42S, programmable calculator with RPN (combined from two images, cropped).jpg"><figcaption>Related Wikimedia image</figcaption></figure>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Linked-list-based_Stack_Pop_Operation-en.gif?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Linked-list-based Stack Pop Operation-en.gif"><figcaption>Related Wikimedia image</figcaption></figure>
+    <hr>
+    <h2>Background</h2>
+    <p>In computer science , a stack is an abstract data type that serves as a collection of elements with two main operations: Additionally, a peek operation can, without modifying the stack, return the value of the last element added (the item at the top of the stack). The name stack is an analogy to a set of physical items stacked one atop another, such as a stack of plates. The order in which elements are added to or removed from a stack is described as last in, first out , referred to by the acronym LIFO . As with a stack of physical objects, this structure makes it easy to take an item off the top of the stack, but accessing a datum deeper in the stack typically requires removing multiple other items first. Considered a sequential collection, a stack has one end which is the only position at which the push and pop operations may occur, the top of the stack, and is fixed at the other end, the bottom . A stack may be implemented as, for example, a singly linked list with a pointer to the top element. A stack may be implemented to have a bounded capacity. If the stack is full and does not contain enough space to accept another element, the stack is in a state of stack overflow .</p>
+    <hr>
+    <h2>History</h2>
+    <p>Stacks entered the computer science literature in 1946, when Alan Turing used the terms &quot;bury&quot; and &quot;unbury&quot; as a means of calling and returning from subroutines. Subroutines and a two-level stack had already been implemented in Konrad Zuse &#x27;s Z4 in 1945. Klaus Samelson and Friedrich L. Bauer of the Technical University of Munich proposed the idea of a stack called Operationskeller (&quot;operational cellar&quot;) in 1955 and filed a patent in 1957. In March 1988, by which time Samelson was deceased, Bauer received the IEEE Computer Pioneer Award for the invention of the stack principle. Similar concepts were independently developed by Charles Leonard Hamblin in the first half of 1954 and by Wilhelm Kämmerer [ de ] with his automatisches Gedächtnis (&quot;automatic memory&quot;) in 1958. Stacks are often described using the analogy of a spring-loaded stack of plates in a cafeteria. Clean plates are placed on top of the stack, pushing down any plates already there. When the top plate is removed from the stack, the one below it is elevated to become the new top plate.</p>
+    <hr>
+    <h2>Non-essential operations</h2>
+    <p>In many implementations, a stack has more operations than the essential &quot;push&quot; and &quot;pop&quot; operations. An example of a non-essential operation is &quot;top of stack&quot;, or &quot;peek&quot;, which observes the top element without removing it from the stack. Since this can be broken down into a &quot;pop&quot; followed by a &quot;push&quot; to return the same data to the stack, it is not considered an essential operation. If the stack is empty, an underflow condition will occur upon execution of either the &quot;peek&quot; or &quot;pop&quot; operation. Additionally, many implementations include convenience operations that handle common tasks, such as checking if the stack is empty or returning its size.</p>
+    <hr>
+    <h2>Implementation</h2>
+    <p>A stack can be easily implemented either through an array or a linked list , as it is merely a special case of a list. In either case, what identifies the data structure as a stack is not the implementation but the interface: the user is only allowed to pop or push items onto the array or linked list, with few other helper operations. The following will demonstrate both implementations using pseudocode . An array can be used to implement a (bounded) stack, as follows. The first element, usually at the zero offset , is the bottom, resulting in array[0] being the first element pushed onto the stack and the last element popped off. The program must keep track of the size (length) of the stack, using a variable top that records the number of items pushed so far, therefore pointing to the place in the array where the next element is to be inserted (assuming a zero-based index convention). Thus, the stack itself can be effectively implemented as a three-element structure: The push operation adds an element and increments the top index, after checking for overflow: Similarly, pop decrements the top index after checking for underflow, and returns the item that was previously the top one: Using a dynamic array , it is possible to implement a stack that can grow or shrink as much as needed. The size of the stack is simply the size of the dynamic array, which is a very efficient implement</p>
+    <hr>
+    <h2>See also</h2>
+    <ul>
+      <li><a href="Boulton_Paul_Sidestrand.html">Boulton Paul Sidestrand</a></li>
+      <li><a href="William_Nicolson.html">William Nicolson</a></li>
+      <li><a href="Bravo_Saudi_Arabia.html">Bravo (Saudi Arabia)</a></li>
+      <li><a href="R_E_Foster.html">R. E. Foster</a></li>
+      <li><a href="Bassetlaw_District.html">Bassetlaw District</a></li>
+    </ul>
+    <hr>
+    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Stack_(abstract_data_type)">Wikimedia article</a></small></p>
+    <p><i>Last edited: December 16, 2026</i></p>
+  </div>
+</div>
+</body>
+</html>

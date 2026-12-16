@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GUID Partition Table - Wiki2</title>
+  <meta name="description" content="The Globally Unique Identifier (GUID) Partition Table is a standard for the layout of partition tables of a physical computer storage device, such as a hard disk drive or solid-state drive. It is part of the Unified Extensible Firmware Inte">
+  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/GUID_Partition_Table.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wiki2">
+  <meta property="og:title" content="GUID Partition Table - Wiki2">
+  <meta property="og:description" content="The Globally Unique Identifier (GUID) Partition Table is a standard for the layout of partition tables of a physical computer storage device, such as a hard disk drive or solid-state drive. It is part of the Unified Extensible Firmware Inte">
+  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/GUID_Partition_Table.html">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/0/07/GUID_Partition_Table_Scheme.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GUID Partition Table - Wiki2">
+  <meta name="twitter:description" content="The Globally Unique Identifier (GUID) Partition Table is a standard for the layout of partition tables of a physical computer storage device, such as a hard disk drive or solid-state drive. It is part of the Unified Extensible Firmware Inte">
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/0/07/GUID_Partition_Table_Scheme.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>Wiki2</h2>
+    <a href="../index.html">Main Page</a>
+    <a href="../article.html">Random Page</a>
+    <a href="../index.html#categories">Categories</a>
+    <hr>
+    <h3>WikiTube</h3>
+    <a href="../wiki2ube/">Video Index</a>
+  </div>
+  <div class="content">
+    <h1>GUID Partition Table</h1>
+    <p><b>GUID Partition Table</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+    <p>The Globally Unique Identifier (GUID) Partition Table is a standard for the layout of partition tables of a physical computer storage device, such as a hard disk drive or solid-state drive. It is part of the Unified Extensible Firmware Interface (UEFI) standard.</p>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/0/07/GUID_Partition_Table_Scheme.svg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="GUID Partition Table"><figcaption>Related Wikimedia image</figcaption></figure>
+    <figure class="article-image"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/WD_Blue_WD5000LPVX_-_controller_-_Winbond_25X20CLVIG-0182.jpg/960px-WD_Blue_WD5000LPVX_-_controller_-_Winbond_25X20CLVIG-0182.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="WD Blue WD5000LPVX - controller - Winbond 25X20CLVIG-0182.jpg"><figcaption>Related Wikimedia image</figcaption></figure>
+    <hr>
+    <h2>Background</h2>
+    <p>The Globally Unique Identifier (GUID) Partition Table is a standard for the layout of partition tables of a physical computer storage device , such as a hard disk drive or solid-state drive . It is part of the Unified Extensible Firmware Interface (UEFI) standard. It has several advantages over master boot record (MBR) partition tables, such as support for more than four primary partitions and 64-bit rather than 32-bit logical block addresses (LBA) for blocks on a storage device. The larger LBA size supports larger disks. Some BIOSes support GPT partition tables as well as MBR partition tables, in order to support larger disks than MBR partition tables can support. GPT uses universally unique identifiers (UUIDs), which are also known as globally unique identifiers (GUIDs), to identify partitions and partition types. All modern personal computer operating systems support GPT. Some, including macOS and Microsoft Windows on the x86 architecture, support booting from GPT partitions only on systems with EFI firmware, but FreeBSD and most Linux distributions can boot from GPT partitions on systems with either the BIOS or the EFI firmware interface.</p>
+    <hr>
+    <h2>History</h2>
+    <p>The Master Boot Record (MBR) partitioning scheme, widely used since the early 1980s, had limitations when it came to modern hardware. The available size for block addresses and related information is limited to 32 bits. For hard disks with 512‑byte sectors, the MBR partition table entries allow a maximum size of 2 TiB (2 × 512‑bytes) or 2.20 TB (2.20 × 10 bytes). In the late 1990s, Intel developed a new partition table format as part of what eventually became the Unified Extensible Firmware Interface (UEFI). The GUID Partition Table is specified in chapter 5 of the UEFI 2.11 specification. GPT uses 64 bits for logical block addresses, allowing a maximum disk size of 2 sectors. For disks with 512‑byte sectors, the maximum size is 8 ZiB (2 × 512‑bytes) or 9.44 ZB (9.44 × 10 bytes). For disks with 4,096‑byte sectors the maximum size is 64 ZiB (2 × 4,096‑bytes) or 75.6 ZB (75.6 × 10 bytes). In 2010, hard-disk manufacturers introduced drives with 4,096‑byte sectors ( Advanced Format ). For compatibility with legacy hardware and software, those drives include an emulation technology ( 512e ) that presents 512‑byte sectors to the entity accessing the hard drive, despite their underlying 4,096‑byte physical sectors. Performance could be degraded on write operations, when the drive is forced to perform two read-modify-write operations to satisfy a single misaligned 4,096‑byte write oper</p>
+    <hr>
+    <h2>Features</h2>
+    <p>Like MBR, GPT uses logical block addressing (LBA) in place of the historical cylinder-head-sector (CHS) addressing. The protective MBR is stored at LBA 0, and the GPT header is in LBA 1. The GPT header has a pointer to the partition table ( Partition Entry Array ), which is typically at LBA 2. Each entry in the partition table has the same size, which is 128 or 256 or 512, etc., bytes; typically this size is 128 bytes. The UEFI specification stipulates that a minimum of 16,384 bytes, regardless of sector size, are allocated for the Partition Entry Array. Thus, on a disk with 512-byte sectors, at least 32 sectors are used for the Partition Entry Array, and the first usable block is at LBA 34 or higher, while on a 4,096-byte sector disk, at least 4 sectors are used for the Partition Entry Array, and the first usable block is at LBA 6 or higher. In addition to the primary GPT header and Partition Entry Array, stored at the beginning of the disk, there is a backup GPT header and Partition Entry Array, stored at the end of the disk. The backup GPT header must be at the last block on the disk (LBA -1) and the backup Partition Entry Array is placed between the end of the last partition and the last block.</p>
+    <hr>
+    <h2>Protective MBR (LBA 0)</h2>
+    <p>For limited backward compatibility, the space of the legacy Master Boot Record (MBR) is still reserved in the GPT specification, but it is now used in a way that prevents MBR-based disk utilities from misrecognizing and possibly overwriting GPT disks. This is referred to as a protective MBR . A single partition of type EEh, encompassing the entire GPT drive (where &quot;entire&quot; actually means as much of the drive as can be represented in an MBR), is indicated and identifies it as GPT. Operating systems and tools which cannot read GPT disks will generally recognize the disk as containing one partition of unknown type and no empty space, and will typically refuse to modify the disk unless the user explicitly requests and confirms the deletion of this partition. This minimizes accidental erasures. Furthermore, GPT-aware OSes may check the protective MBR and if the enclosed partition type is not of type EEh or if there are multiple partitions defined on the target device, the OS may refuse to manipulate the partition table. If the actual size of the disk exceeds the maximum partition size representable using the legacy 32-bit LBA entries in the MBR partition table, the recorded size of this partition is clipped at the maximum, thereby ignoring the rest of the disk. This amounts to a maximum reported size of 2 TiB, assuming a disk with 512 bytes per sector (see 512e ). It would result in</p>
+    <hr>
+    <h2>See also</h2>
+    <ul>
+      <li><a href="Ern_Goldfinger.html">Ernő Goldfinger</a></li>
+      <li><a href="Prospect_theory.html">Prospect theory</a></li>
+      <li><a href="Laindon_railway_station.html">Laindon railway station</a></li>
+      <li><a href="Frank_Thornton.html">Frank Thornton</a></li>
+      <li><a href="Goose.html">Goose</a></li>
+    </ul>
+    <hr>
+    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/GUID_Partition_Table">Wikimedia article</a></small></p>
+    <p><i>Last edited: December 16, 2026</i></p>
+  </div>
+</div>
+</body>
+</html>
