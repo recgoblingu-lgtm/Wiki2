@@ -209239,12 +209239,20 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Manjiang_dialect",
       "generated_at": "2026-12-17T01:06:17+00:00"
+    },
+    {
+      "title": "Besiege Together",
+      "filename": "Besiege_Together.html",
+      "category": "Sandbox games",
+      "source": "https://en.wikipedia.org/wiki/Besiege_(video_game)",
+      "generated_at": "2026-12-17T07:09:22+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|562a4c3046364e010b01e00a|84051513",
-    "Category:Arcade video games": "page|4c2a3a303244043a5403064c2a3a303244043a54011701dcc0dcc4dcc0dcdc|7122339",
+    "Category:Indie games": "page|5a46524c0450524c4404504604303a3204050e30322a503804362a4232042c5a04422a3c464c3a505a050e01250c01dcc2dcbfdcc2dcc1dcbfdc0c|68025720",
+    "Category:Arcade video games": "page|4e4640542a404652010c01dc0b|3828911",
     "Category:Video game franchises": "page|562a4c4e0409924e324c3a324e0994011101e010|873111",
+    "Category:Horror video games": "page|4246444e50324c043846524e32040992543a30324604362a42320994011e01dcbfdc15|6787239",
     "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640",
     "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
