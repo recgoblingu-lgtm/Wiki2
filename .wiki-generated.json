@@ -209232,13 +209232,20 @@
       "category": "Indie games",
       "source": "https://en.wikipedia.org/wiki/Soundodger",
       "generated_at": "2026-12-16T19:42:50+00:00"
+    },
+    {
+      "title": "Manjiang dialect",
+      "filename": "Manjiang_dialect.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Manjiang_dialect",
+      "generated_at": "2026-12-17T01:06:17+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|502a4c502a4c524e043e325a0604503832030650383204502a4c502a4c524e043e325a01250501dcbedcc2dcc3dcc3dcbedc06|73946539",
-    "Category:Arcade video games": "page|4446542a040f5397010a01dc09|80554221",
-    "Category:Video game franchises": "page|4e4832404034464c2e32010e01dcc2dc08|46894073",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
+    "Category:Indie games": "page|562a4c3046364e010b01e00a|84051513",
+    "Category:Arcade video games": "page|4c2a3a303244043a5403064c2a3a303244043a54011701dcc0dcc4dcc0dcdc|7122339",
+    "Category:Video game franchises": "page|562a4c4e0409924e324c3a324e0994011101e010|873111",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
 }
