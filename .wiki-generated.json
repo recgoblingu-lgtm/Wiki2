@@ -209253,12 +209253,17 @@
       "category": "Horror games",
       "source": "https://en.wikipedia.org/wiki/Drunken_Goddess_Reflux",
       "generated_at": "2026-12-18T14:01:30+00:00"
+    },
+    {
+      "title": "Brickadia",
+      "filename": "Brickadia.html",
+      "category": "Sandbox games",
+      "source": "https://en.wikipedia.org/wiki/Brickadia",
+      "generated_at": "2026-12-19T01:31:09+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|5a46524c0450524c4404504604303a3204050e30322a503804362a4232042c5a04422a3c464c3a505a050e01250c01dcc2dcbfdcc2dcc1dcbfdc0c|68025720",
-    "Category:Arcade video games": "page|502a502a3e2a32075a042c3a3604343a363850324c011801dcbedcc3dc0a|83887600",
-    "Category:Video game franchises": "page|562a4c4e0409924e324c3a324e0994011101e010|873111",
+    "Category:Arcade video games": "page|56324040504c3a4e010c01e00b|10424209",
     "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
   }
 }
