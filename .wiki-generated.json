@@ -209260,10 +209260,19 @@
       "category": "Sandbox games",
       "source": "https://en.wikipedia.org/wiki/Brickadia",
       "generated_at": "2026-12-19T01:31:09+00:00"
+    },
+    {
+      "title": "Milford Sound",
+      "filename": "Milford_Sound.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+      "generated_at": "2026-12-19T12:51:21+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|56324040504c3a4e010c01e00b|10424209",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046"
+    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
+    "Category:Indie games": "page|2c2a40303a096e4e042c2a4e3a2e4e043a44043230522e2a503a4644042a44300440322a4c443a443601250b01dcbfdcbddcb9dc0b|61501909",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
+    "Category:Arcade video games": "page|2a4c422a303a404046044c2a2e3a4436011401dcbddc09|84096715"
   }
 }
