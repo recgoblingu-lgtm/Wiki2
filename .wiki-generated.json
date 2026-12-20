@@ -209267,12 +209267,145 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Milford_Sound",
       "generated_at": "2026-12-19T12:51:21+00:00"
+    },
+    {
+      "title": "BEWARE",
+      "filename": "BEWARE.html",
+      "category": "Indie games",
+      "source": "https://en.wikipedia.org/wiki/BEWARE",
+      "generated_at": "2026-12-20T17:56:59+00:00"
+    },
+    {
+      "title": "Resident Evil 2 (2019 video game)",
+      "filename": "Resident_Evil_2_2019_video_game.html",
+      "category": "Horror games",
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil_2_(2019_video_game)",
+      "generated_at": "2026-12-20T17:57:27+00:00"
+    },
+    {
+      "title": "Uh! Oh! (children's book series)",
+      "filename": "Uh_Oh_children_s_book_series.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Uh!_Oh!_(children's_book_series)",
+      "generated_at": "2026-12-20T17:57:53+00:00"
+    },
+    {
+      "title": "Advanced Space Vision System",
+      "filename": "Advanced_Space_Vision_System.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Advanced_Space_Vision_System",
+      "generated_at": "2026-12-20T17:58:23+00:00"
+    },
+    {
+      "title": "USS Paricutin",
+      "filename": "USS_Paricutin.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/USS_Paricutin",
+      "generated_at": "2026-12-20T17:58:43+00:00"
+    },
+    {
+      "title": "Outcome-based education",
+      "filename": "Outcome_based_education.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Outcome-based_education",
+      "generated_at": "2026-12-20T17:59:02+00:00"
+    },
+    {
+      "title": "Ether One",
+      "filename": "Ether_One.html",
+      "category": "Indie games",
+      "source": "https://en.wikipedia.org/wiki/Ether_One",
+      "generated_at": "2026-12-20T17:59:09+00:00"
+    },
+    {
+      "title": "Ossie Blanco",
+      "filename": "Ossie_Blanco.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Ossie_Blanco",
+      "generated_at": "2026-12-20T17:59:36+00:00"
+    },
+    {
+      "title": "Expeditors International",
+      "filename": "Expeditors_International.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Expeditors_International",
+      "generated_at": "2026-12-20T18:00:01+00:00"
+    },
+    {
+      "title": "Crossfire (video game series)",
+      "filename": "Crossfire_video_game_series.html",
+      "category": "Game franchises",
+      "source": "https://en.wikipedia.org/wiki/Crossfire_(video_game_series)",
+      "generated_at": "2026-12-20T18:00:20+00:00"
+    },
+    {
+      "title": "Treffle Berthlaume",
+      "filename": "Treffle_Berthlaume.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Treffle_Berthlaume",
+      "generated_at": "2026-12-20T18:00:40+00:00"
+    },
+    {
+      "title": "Cubic graph",
+      "filename": "Cubic_graph.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Cubic_graph",
+      "generated_at": "2026-12-20T18:01:05+00:00"
+    },
+    {
+      "title": "La-Mulana",
+      "filename": "La_Mulana.html",
+      "category": "Indie games",
+      "source": "https://en.wikipedia.org/wiki/La-Mulana",
+      "generated_at": "2026-12-20T18:01:15+00:00"
+    },
+    {
+      "title": "Address",
+      "filename": "Address.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Address",
+      "generated_at": "2026-12-20T18:01:40+00:00"
+    },
+    {
+      "title": "Texas State Highway 82",
+      "filename": "Texas_State_Highway_82.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Texas_State_Highway_82",
+      "generated_at": "2026-12-20T18:02:01+00:00"
+    },
+    {
+      "title": "Talcott Parsons",
+      "filename": "Talcott_Parsons.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Talcott_Parsons",
+      "generated_at": "2026-12-20T18:02:30+00:00"
+    },
+    {
+      "title": "Armand Le Véel",
+      "filename": "Armand_Le_V_el.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Armand_Le_V%C3%A9el",
+      "generated_at": "2026-12-20T18:02:50+00:00"
+    },
+    {
+      "title": "HMS Cattistock",
+      "filename": "HMS_Cattistock.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/HMS_Cattistock",
+      "generated_at": "2026-12-20T18:03:14+00:00"
+    },
+    {
+      "title": "KNWN (AM)",
+      "filename": "KNWN_AM.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/KNWN_(AM)",
+      "generated_at": "2026-12-20T18:03:35+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
-    "Category:Indie games": "page|2c2a40303a096e4e042c2a4e3a2e4e043a44043230522e2a503a4644042a44300440322a4c443a443601250b01dcbfdcbddcb9dc0b|61501909",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Arcade video games": "page|2a4c422a303a404046044c2a2e3a4436011401dcbddc09|84096715"
+    "Category:Indie games": "page|4e2e0f045444010901dcdcc5dcdc|64671541",
+    "Category:Arcade video games": "page|502a502a3e2a32075a042c3a3604343a363850324c011801dcbedcc3dc0a|83887600",
+    "Category:Video game franchises": "page|422a4c54324004544e08042e2a482e4642011501dcbcdc09|446464",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
   }
 }
