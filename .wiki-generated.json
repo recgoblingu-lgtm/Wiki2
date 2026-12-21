@@ -209400,12 +209400,21 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/KNWN_(AM)",
       "generated_at": "2026-12-20T18:03:35+00:00"
+    },
+    {
+      "title": "Faint Object Spectrograph",
+      "filename": "Faint_Object_Spectrograph.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Faint_Object_Spectrograph",
+      "generated_at": "2026-12-21T21:46:35+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|4e2e0f045444010901dcdcc5dcdc|64671541",
-    "Category:Arcade video games": "page|502a502a3e2a32075a042c3a3604343a363850324c011801dcbedcc3dc0a|83887600",
-    "Category:Video game franchises": "page|422a4c54324004544e08042e2a482e4642011501dcbcdc09|446464",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
+    "Category:Indie games": "page|4e402a5a04503832044e483a4c32043a3a011501dcbedcc1dcdc|76606502",
+    "Category:Arcade video games": "page|504c3a5c322a40010b01dc0a|2735475",
+    "Category:Video game franchises": "page|48402a4432504e3a3032010e01dcc1dc07|72838664",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788",
+    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536"
   }
 }
