@@ -1,63 +1,63 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>IBM 801 - Wiki2</title>
-  <meta name="description" content="The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant ad">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/IBM_801.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="IBM 801 - Wiki2">
-  <meta property="og:description" content="The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant ad">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/IBM_801.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IBM 801 - Wiki2">
-  <meta name="twitter:description" content="The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant ad">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>IBM 801 - Wiki2</title>
+<meta content="The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant ad" name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/IBM_801.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="IBM 801" property="og:title"/>
+<meta content="IBM 801 is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/IBM_801.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="IBM 801" name="twitter:title"/>
+<meta content="IBM 801 is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>IBM 801</h1>
-    <p><b>IBM 801</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant addressing modes found in CISC designs. Originally developed as the processor for a telephone switch, it was later used as the basis for a minicomputer and a number of products for IBM&#x27;s mainframe line. The initial 24-bit design was used until the early 1980s. It was then replaced by 32-bit implementations of the same concepts, which evolved into the modern 64-bit IBM Power Systems platform.</p>
-
-    <hr>
-    <h2>Background</h2>
-    <p>The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant addressing modes found in CISC designs. Originally developed as the processor for a telephone switch , it was later used as the basis for a minicomputer and a number of products for IBM&#x27;s mainframe line. The initial 24-bit design was used until the early 1980s. It was then replaced by 32-bit implementations of the same concepts, which evolved into the modern 64-bit IBM Power Systems platform. During the initial design the system was considered as a simple processor with limited functionality that would not compete with IBM&#x27;s more complex systems like the System/370 . But as they explored the concept using huge amounts of performance data collected from their customers, the team was able to demonstrate that the simple design was able to easily outperform even the most powerful classic CPU designs. Applying these same techniques to existing machines like the S/370, that is, ignoring the many complex opcodes in favour of doing everything it could in registers, doubled the performance of those systems as well. The complexity of these older designs actually led to slower and much more costly machines, spending considerable complexity implementing co</p>
-    <hr>
-    <h2>Original concept</h2>
-    <p>In 1974, IBM began examining the possibility of constructing a telephone switch to handle one million calls an hour, or about 300 calls per second. They calculated that each call would require 20,000 instructions to complete, and when timing overhead and other considerations were added, such a machine required performance of about 12 MIPS. This would require a significant advance in performance; their current top-of-the-line machine, the IBM System/370 Model 168 of late 1972, offered about 3 MIPS. The group working on this project at the Thomas J. Watson Research Center , including John Cocke , designed a processor for this purpose. To reach the required performance, they considered the sort of operations such a machine required and removed any that were not appropriate. This led to the removal of a floating-point unit for instance, which would not be needed in this application. More critically, they also removed many of the instructions that worked on data in main memory and left only those instructions that worked on the internal processor registers , as these were much faster and the simple code in a telephone switch could be written to use only these types of instructions. The result of this work was a conceptual design for a simplified processor with the required performance. The telephone switch project was canceled in 1975, but the team had made considerable progress on </p>
-    <hr>
-    <h2>Rationale against use of microcode</h2>
-    <p>This conclusion flew in the face of contemporary processor design, which was based on the concept of using microcode . IBM had been among the first to make widespread use of this technique as part of their System/360 series. The 360s, and later the 370s, came in a variety of performance levels that all ran the same machine language code. On the high-end machines, many of these instructions were implemented directly in hardware, like a floating point unit , while low-end machines could instead simulate those instructions using a sequence of other instructions encoded in microcode. This allowed a single application binary interface to run across the entire lineup and allowed the customers to feel confident that if more performance was ever needed they could move up to a faster machine without any other changes. Microcode allowed a simple processor to offer many instructions, which had been used by the designers to implement a wide variety of addressing modes . For instance, an instruction like ADD might have a dozen variations, one that adds two numbers in internal registers, one that adds a register to a value in memory, one that adds two values from memory, etc. This allowed the programmer to select the exact version they needed for any particular task. The processor would read that instruction and use microcode to break it into a series of internal instructions. For instance, </p>
-    <hr>
-    <h2>First implementations</h2>
-    <p>The initially proposed architecture was a machine with sixteen 24-bit registers and without virtual memory . It used a two-operand format in the instruction, so that instructions were generally of the form A = A + B , as opposed to the three-operand format, A = B + C . The resulting CPU was operational by the summer of 1980 and was implemented using Motorola MECL-10K discrete component technology on large wire-wrapped custom boards. The CPU was clocked at 66 ns cycles (approximately 15.15 MHz) and could compute at the fast speed of approximately 15 MIPS . For comparison, the leading mainframe in their lineup in 1980 was the IBM 3033 , which ran at around 5 MIPS. The 801 architecture was used in a variety of IBM devices, including channel controllers for their S/370 mainframes (such as the IBM 3090 ), various networking devices, and as a vertical microcode execution unit in the 9373 and 9375 processors of the IBM 9370 mainframe family. The original version of the 801 architecture was the basis for the architecture of the IBM ROMP microprocessor used in the IBM RT PC workstation computer and several experimental computers from IBM Research . A derivative of the 801 architecture with 32-bit addressing named Iliad was intended to serve as the primary processor of the unsuccessful Fort Knox midrange system project.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Patrick_Tierney_author.html">Patrick Tierney (author)</a></li>
-      <li><a href="Bondage_positions_and_methods.html">Bondage positions and methods</a></li>
-      <li><a href="Itapemirim_Esp_rito_Santo.html">Itapemirim, Espírito Santo</a></li>
-      <li><a href="Meshell_Ndegeocello.html">Meshell Ndegeocello</a></li>
-      <li><a href="USS_Adams.html">USS Adams</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/IBM_801">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 22, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>IBM 801</h1>
+<p><b>IBM 801</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant addressing modes found in CISC designs. Originally developed as the processor for a telephone switch, it was later used as the basis for a minicomputer and a number of products for IBM's mainframe line. The initial 24-bit design was used until the early 1980s. It was then replaced by 32-bit implementations of the same concepts, which evolved into the modern 64-bit IBM Power Systems platform.</p>
+<hr/>
+<h2>Background</h2>
+<p>The 801 was an experimental central processing unit (CPU) design developed by IBM during the 1970s. It is considered to be the first modern RISC design, relying on processor registers for all computations and eliminating the many variant addressing modes found in CISC designs. Originally developed as the processor for a telephone switch , it was later used as the basis for a minicomputer and a number of products for IBM's mainframe line. The initial 24-bit design was used until the early 1980s. It was then replaced by 32-bit implementations of the same concepts, which evolved into the modern 64-bit IBM Power Systems platform. During the initial design the system was considered as a simple processor with limited functionality that would not compete with IBM's more complex systems like the System/370 . But as they explored the concept using huge amounts of performance data collected from their customers, the team was able to demonstrate that the simple design was able to easily outperform even the most powerful classic CPU designs. Applying these same techniques to existing machines like the S/370, that is, ignoring the many complex opcodes in favour of doing everything it could in registers, doubled the performance of those systems as well. The complexity of these older designs actually led to slower and much more costly machines, spending considerable complexity implementing co</p>
+<hr/>
+<h2>Original concept</h2>
+<p>In 1974, IBM began examining the possibility of constructing a telephone switch to handle one million calls an hour, or about 300 calls per second. They calculated that each call would require 20,000 instructions to complete, and when timing overhead and other considerations were added, such a machine required performance of about 12 MIPS. This would require a significant advance in performance; their current top-of-the-line machine, the IBM System/370 Model 168 of late 1972, offered about 3 MIPS. The group working on this project at the Thomas J. Watson Research Center , including John Cocke , designed a processor for this purpose. To reach the required performance, they considered the sort of operations such a machine required and removed any that were not appropriate. This led to the removal of a floating-point unit for instance, which would not be needed in this application. More critically, they also removed many of the instructions that worked on data in main memory and left only those instructions that worked on the internal processor registers , as these were much faster and the simple code in a telephone switch could be written to use only these types of instructions. The result of this work was a conceptual design for a simplified processor with the required performance. The telephone switch project was canceled in 1975, but the team had made considerable progress on </p>
+<hr/>
+<h2>Rationale against use of microcode</h2>
+<p>This conclusion flew in the face of contemporary processor design, which was based on the concept of using microcode . IBM had been among the first to make widespread use of this technique as part of their System/360 series. The 360s, and later the 370s, came in a variety of performance levels that all ran the same machine language code. On the high-end machines, many of these instructions were implemented directly in hardware, like a floating point unit , while low-end machines could instead simulate those instructions using a sequence of other instructions encoded in microcode. This allowed a single application binary interface to run across the entire lineup and allowed the customers to feel confident that if more performance was ever needed they could move up to a faster machine without any other changes. Microcode allowed a simple processor to offer many instructions, which had been used by the designers to implement a wide variety of addressing modes . For instance, an instruction like ADD might have a dozen variations, one that adds two numbers in internal registers, one that adds a register to a value in memory, one that adds two values from memory, etc. This allowed the programmer to select the exact version they needed for any particular task. The processor would read that instruction and use microcode to break it into a series of internal instructions. For instance, </p>
+<hr/>
+<h2>First implementations</h2>
+<p>The initially proposed architecture was a machine with sixteen 24-bit registers and without virtual memory . It used a two-operand format in the instruction, so that instructions were generally of the form A = A + B , as opposed to the three-operand format, A = B + C . The resulting CPU was operational by the summer of 1980 and was implemented using Motorola MECL-10K discrete component technology on large wire-wrapped custom boards. The CPU was clocked at 66 ns cycles (approximately 15.15 MHz) and could compute at the fast speed of approximately 15 MIPS . For comparison, the leading mainframe in their lineup in 1980 was the IBM 3033 , which ran at around 5 MIPS. The 801 architecture was used in a variety of IBM devices, including channel controllers for their S/370 mainframes (such as the IBM 3090 ), various networking devices, and as a vertical microcode execution unit in the 9373 and 9375 processors of the IBM 9370 mainframe family. The original version of the 801 architecture was the basis for the architecture of the IBM ROMP microprocessor used in the IBM RT PC workstation computer and several experimental computers from IBM Research . A derivative of the 801 architecture with 32-bit addressing named Iliad was intended to serve as the primary processor of the unsuccessful Fort Knox midrange system project.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Patrick_Tierney_author.html">Patrick Tierney (author)</a></li>
+<li><a href="Bondage_positions_and_methods.html">Bondage positions and methods</a></li>
+<li><a href="Itapemirim_Esp_rito_Santo.html">Itapemirim, Espírito Santo</a></li>
+<li><a href="Meshell_Ndegeocello.html">Meshell Ndegeocello</a></li>
+<li><a href="USS_Adams.html">USS Adams</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/IBM_801">Wikimedia article</a></small></p>
+<p><i>Last edited: December 22, 2026</i></p>
+</div>
 </div>
 </body>
 </html>

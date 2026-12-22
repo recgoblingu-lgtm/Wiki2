@@ -1,62 +1,63 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Metaballs - Wiki2</title>
-  <meta name="description" content="In computer graphics, metaballs, also known as blobby objects, are organic-looking n-dimensional isosurfaces, characterised by their ability to meld together when in close proximity to create single, contiguous objects.">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Metaballs.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="Metaballs - Wiki2">
-  <meta property="og:description" content="In computer graphics, metaballs, also known as blobby objects, are organic-looking n-dimensional isosurfaces, characterised by their ability to meld together when in close proximity to create single, contiguous objects.">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Metaballs.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Metaballs - Wiki2">
-  <meta name="twitter:description" content="In computer graphics, metaballs, also known as blobby objects, are organic-looking n-dimensional isosurfaces, characterised by their ability to meld together when in close proximity to create single, contiguous objects.">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>Metaballs - Wiki2</title>
+<meta content="In computer graphics, metaballs, also known as blobby objects, are organic-looking n-dimensional isosurfaces, characterised by their ability to meld together when in close proximity to create single, contiguous objects." name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Metaballs.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="Metaballs" property="og:title"/>
+<meta content="Metaballs is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Metaballs.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Metaballs" name="twitter:title"/>
+<meta content="Metaballs is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>Metaballs</h1>
-    <p><b>Metaballs</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>In computer graphics, metaballs, also known as blobby objects, are organic-looking n-dimensional isosurfaces, characterised by their ability to meld together when in close proximity to create single, contiguous objects.</p>
-    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="Metaballs"><figcaption>Related Wikimedia image</figcaption></figure>
-    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Metaball_contact_sheet.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Metaball contact sheet.png"><figcaption>Related Wikimedia image</figcaption></figure>
-    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Metaballs.png"><figcaption>Related Wikimedia image</figcaption></figure>
-    <hr>
-    <h2>Background</h2>
-    <p>In computer graphics , metaballs , also known as blobby objects , are organic-looking n -dimensional isosurfaces , characterised by their ability to meld together when in close proximity to create single, contiguous objects. In solid modelling , polygon meshes are commonly used. In certain instances, however, metaballs are superior. A metaball&#x27;s &quot;blobby&quot; appearance makes them versatile tools, often used to model organic objects and also to create base meshes for sculpting . The technique for rendering metaballs was invented by Jim Blinn in the early 1980s to model atom interactions for Carl Sagan &#x27;s 1980 TV series Cosmos . It is also referred to colloquially as the &quot; jelly effect&quot; in the motion and UX design community, commonly appearing in UI elements such as navigations and buttons.</p>
-    <hr>
-    <h2>Definition</h2>
-    <p>Each metaball is defined as a function in n dimensions (e.g., for three dimensions, ; three-dimensional metaballs tend to be most common, with two-dimensional implementations popular as well). A thresholding value is also chosen, to define a solid volume. Then, that is, all points larger than the threshold are inside the metaball.</p>
-    <hr>
-    <h2>Implementation</h2>
-    <p>A typical function chosen for metaballs is simply inverse distance, that is, the contribution to the thresholding function falls off asymptotically toward zero as the distance from the center of the metaball increases: where scales the magnitude of the contribution (changing the radius of a metaball) and is the distance from the ball&#x27;s center, calculated from Cartesian coordinates as: where is the center of the metaball. Various other falloff functions have historically been used for reasons of computational efficiency. Desirable properties of the function include: More complicated models use an inverse square law , or a Gaussian potential constrained to a finite radius or a mixture of polynomials to achieve smoothness. The Soft Object model by the Wyvill brothers provides higher degree of smoothness. A simple generalization of metaballs is to apply the falloff curve to distance-from-lines or distance-from-surfaces. There are a number of ways to render the metaballs to the screen. In the case of three dimensional metaballs, the two most common are brute-force raycasting and the marching cubes algorithm.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Thyatira.html">Thyatira</a></li>
-      <li><a href="Total_Recall_1990_film.html">Total Recall (1990 film)</a></li>
-      <li><a href="Howard_Street_Tunnel_fire.html">Howard Street Tunnel fire</a></li>
-      <li><a href="John_A_Roebling.html">John A. Roebling</a></li>
-      <li><a href="Ravenna_Park.html">Ravenna Park</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Metaballs">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 22, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>Metaballs</h1>
+<p><b>Metaballs</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>In computer graphics, metaballs, also known as blobby objects, are organic-looking n-dimensional isosurfaces, characterised by their ability to meld together when in close proximity to create single, contiguous objects.</p>
+<figure class="article-image"><img alt="Metaballs" src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original"/><figcaption>Related Wikimedia image</figcaption></figure>
+<figure class="article-image"><img alt="Metaball contact sheet.png" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Metaball_contact_sheet.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled"/><figcaption>Related Wikimedia image</figcaption></figure>
+<figure class="article-image"><img alt="Metaballs.png" src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Metaballs.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled"/><figcaption>Related Wikimedia image</figcaption></figure>
+<hr/>
+<h2>Background</h2>
+<p>In computer graphics , metaballs , also known as blobby objects , are organic-looking n -dimensional isosurfaces , characterised by their ability to meld together when in close proximity to create single, contiguous objects. In solid modelling , polygon meshes are commonly used. In certain instances, however, metaballs are superior. A metaball's "blobby" appearance makes them versatile tools, often used to model organic objects and also to create base meshes for sculpting . The technique for rendering metaballs was invented by Jim Blinn in the early 1980s to model atom interactions for Carl Sagan 's 1980 TV series Cosmos . It is also referred to colloquially as the " jelly effect" in the motion and UX design community, commonly appearing in UI elements such as navigations and buttons.</p>
+<hr/>
+<h2>Definition</h2>
+<p>Each metaball is defined as a function in n dimensions (e.g., for three dimensions, ; three-dimensional metaballs tend to be most common, with two-dimensional implementations popular as well). A thresholding value is also chosen, to define a solid volume. Then, that is, all points larger than the threshold are inside the metaball.</p>
+<hr/>
+<h2>Implementation</h2>
+<p>A typical function chosen for metaballs is simply inverse distance, that is, the contribution to the thresholding function falls off asymptotically toward zero as the distance from the center of the metaball increases: where scales the magnitude of the contribution (changing the radius of a metaball) and is the distance from the ball's center, calculated from Cartesian coordinates as: where is the center of the metaball. Various other falloff functions have historically been used for reasons of computational efficiency. Desirable properties of the function include: More complicated models use an inverse square law , or a Gaussian potential constrained to a finite radius or a mixture of polynomials to achieve smoothness. The Soft Object model by the Wyvill brothers provides higher degree of smoothness. A simple generalization of metaballs is to apply the falloff curve to distance-from-lines or distance-from-surfaces. There are a number of ways to render the metaballs to the screen. In the case of three dimensional metaballs, the two most common are brute-force raycasting and the marching cubes algorithm.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Thyatira.html">Thyatira</a></li>
+<li><a href="Total_Recall_1990_film.html">Total Recall (1990 film)</a></li>
+<li><a href="Howard_Street_Tunnel_fire.html">Howard Street Tunnel fire</a></li>
+<li><a href="John_A_Roebling.html">John A. Roebling</a></li>
+<li><a href="Ravenna_Park.html">Ravenna Park</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Metaballs">Wikimedia article</a></small></p>
+<p><i>Last edited: December 22, 2026</i></p>
+</div>
 </div>
 </body>
 </html>

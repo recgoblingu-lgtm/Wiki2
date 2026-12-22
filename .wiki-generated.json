@@ -212907,13 +212907,28 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Notting_Hill_Gate_tube_station",
       "generated_at": "2026-12-22T13:31:37+00:00"
+    },
+    {
+      "title": "Kamen Rider (1971 TV series)",
+      "filename": "Kamen_Rider_1971_TV_series.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Kamen_Rider_(1971_TV_series)",
+      "generated_at": "2026-12-22T21:59:01+00:00"
+    },
+    {
+      "title": "Legend (1985 film)",
+      "filename": "Legend_1985_film.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Legend_(1985_film)",
+      "generated_at": "2026-12-22T21:59:35+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4446542a040f5397010a01dc09|80554221",
-    "Category:Video game franchises": "page|562a4c3a46562a4c32010d01e0c2e007|1304812",
-    "Category:Indie games": "page|303242462e4c2a2e5a040992543a30324604362a42320994011a01dc19|7551338",
+    "Category:Arcade video games": "page|4c2a3a303244043a5403064c2a3a303244043a54011701dcc0dcc4dcc0dcdc|7122339",
+    "Category:Indie games": "page|344c2a5a3230043e443a3638504e011201dcc0dc0a|38595460",
+    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
     "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788",
+    "Category:Horror video games": "page|4246443046044232303a2e2a404e011201dcc1dc0b|41553536"
   }
 }
