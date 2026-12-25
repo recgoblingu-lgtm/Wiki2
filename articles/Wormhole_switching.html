@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wormhole switching - Wiki2</title>
+  <meta name="description" content="Wormhole flow control, also called wormhole switching or wormhole routing, is a system of simple flow control in computer networking based on known fixed links. It is a subset of flow control methods called flit-buffer flow control.">
+  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Wormhole_switching.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wiki2">
+  <meta property="og:title" content="Wormhole switching - Wiki2">
+  <meta property="og:description" content="Wormhole flow control, also called wormhole switching or wormhole routing, is a system of simple flow control in computer networking based on known fixed links. It is a subset of flow control methods called flit-buffer flow control.">
+  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Wormhole_switching.html">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wormhole-Three-Flows-Interfering.gif?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wormhole switching - Wiki2">
+  <meta name="twitter:description" content="Wormhole flow control, also called wormhole switching or wormhole routing, is a system of simple flow control in computer networking based on known fixed links. It is a subset of flow control methods called flit-buffer flow control.">
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wormhole-Three-Flows-Interfering.gif?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>Wiki2</h2>
+    <a href="../index.html">Main Page</a>
+    <a href="../article.html">Random Page</a>
+    <a href="../index.html#categories">Categories</a>
+    <hr>
+    <h3>WikiTube</h3>
+    <a href="../wiki2ube/">Video Index</a>
+  </div>
+  <div class="content">
+    <h1>Wormhole switching</h1>
+    <p><b>Wormhole switching</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+    <p>Wormhole flow control, also called wormhole switching or wormhole routing, is a system of simple flow control in computer networking based on known fixed links. It is a subset of flow control methods called flit-buffer flow control.</p>
+    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wormhole-Three-Flows-Interfering.gif?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Wormhole-Three-Flows-Interfering.gif"><figcaption>Related Wikimedia image</figcaption></figure>
+    <hr>
+    <h2>Background</h2>
+    <p>Wormhole flow control , also called wormhole switching or wormhole routing , is a system of simple flow control in computer networking based on known fixed links. It is a subset of flow control methods called flit-buffer flow control . Switching is a more appropriate term than routing, as &quot;routing&quot; defines the route or path taken to reach the destination. The wormhole technique does not dictate the route to the destination but decides when the packet moves forward from a router. Wormhole switching is widely used in multicomputers because of its low latency and small requirements at the nodes. Wormhole routing supports very low-latency , high-speed, guaranteed delivery of packets suitable for real-time communication .</p>
+    <hr>
+    <h2>Mechanism principle</h2>
+    <p>In the wormhole flow control, each packet is broken into small pieces called flits ( fl ow control un it s or fl ow control dig it s). Commonly, the first flits, called the header flits, holds information about this packet&#x27;s route (for example, the destination address) and set up the routing behavior for all subsequent flits associated with the packet. The header flits are followed by zero or more body flits which contain the actual payload of data. Some final flits, called the tail flits, perform some bookkeeping to close the connection between the two nodes. In wormhole switching, each buffer is either idle, or allocated to one packet. A header flit can be forwarded to a buffer if this buffer is idle. This allocates the buffer to the packet. A body or trailer flit can be forwarded to a buffer if this buffer is allocated to its packet and is not full. The last flit frees the buffer. If the header flit is blocked in the network, the buffer fills up, and once full, no more flits can be sent: this effect is called &quot;back-pressure&quot; and can be propagated back to the source. The name &quot;wormhole&quot; plays on the way packets are sent over the links: the address is so short that it can be translated before the message itself arrives. This allows the router to quickly set up the routing of the actual message and then &quot;bow out&quot; of the rest of the conversation. Since a packet is transmitted fl</p>
+    <hr>
+    <h2>Example</h2>
+    <p>Consider the 2x2 network of the figure on the right, with 3 packets to be sent: a pink one, made of 4 flits, &#x27;UVWX&#x27;, from C to D; a blue one, made of 4 flits &#x27;abcd&#x27;, from A to F; and a green one, made of 4 flits &#x27;ijkl&#x27;, from E to H. We assume that the routing has been computed, as drawn, and implies a conflict of a buffer, in the bottom-left router. The throughput is of one flit per time unit. First, consider the pink flow: at time 1, the flit &#x27;U&#x27; is sent to the first buffer; at time 2, the flit &#x27;U&#x27; goes through the next buffer (assuming the computation of the route takes no time), and the flit &#x27;V&#x27; is sent to the first buffer, and so on. The blue and green flows requires a step by step presentation:</p>
+    <hr>
+    <h2>Usage</h2>
+    <p>Wormhole techniques are primarily used in multiprocessor systems, notably hypercubes . In a hypercube computer each CPU is attached to several neighbours in a fixed pattern, which reduces the number of hops from one CPU to another. Each CPU is given a number (typically only 8-bit to 16-bit ), which is its network address , and packets to CPUs are sent with this number in the header. When the packet arrives at an intermediate router for forwarding, the router examines the header (very quickly), sets up a circuit to the next router, and then bows out of the conversation. This reduces latency (delay) noticeably compared to store-and-forward switching that waits for the whole packet before forwarding. More recently, wormhole flow control has found its way to applications in network-on-chip systems (NOCs), of which multi-core processors are one flavor. Here, many processor cores, or on a lower level, even functional units can be connected in a network on a single IC package. As wire delays and many other non-scalable constraints on linked processing elements become the dominating factor for design, engineers are looking to simplify organized interconnection networks, in which flow control methods play an important role. The IEEE 1355 and SpaceWire technologies use wormhole.</p>
+    <hr>
+    <h2>See also</h2>
+    <ul>
+      <li><a href="Isaak_August_Dorner.html">Isaak August Dorner</a></li>
+      <li><a href="Fluorescein_angiography.html">Fluorescein angiography</a></li>
+      <li><a href="Crofting.html">Crofting</a></li>
+      <li><a href="Battle_of_Queenston_Heights.html">Battle of Queenston Heights</a></li>
+      <li><a href="North_Shore_Cheetahs.html">North Shore Cheetahs</a></li>
+    </ul>
+    <hr>
+    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Wormhole_switching">Wikimedia article</a></small></p>
+    <p><i>Last edited: December 25, 2026</i></p>
+  </div>
+</div>
+</body>
+</html>

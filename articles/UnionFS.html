@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UnionFS - Wiki2</title>
+  <meta name="description" content="Unionfs is a filesystem service for Linux, FreeBSD and NetBSD which implements a union mount for other file systems. It allows files and directories of separate file systems, known as branches, to be transparently overlaid, forming a single">
+  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/UnionFS.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wiki2">
+  <meta property="og:title" content="UnionFS - Wiki2">
+  <meta property="og:description" content="Unionfs is a filesystem service for Linux, FreeBSD and NetBSD which implements a union mount for other file systems. It allows files and directories of separate file systems, known as branches, to be transparently overlaid, forming a single">
+  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/UnionFS.html">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UnionFS - Wiki2">
+  <meta name="twitter:description" content="Unionfs is a filesystem service for Linux, FreeBSD and NetBSD which implements a union mount for other file systems. It allows files and directories of separate file systems, known as branches, to be transparently overlaid, forming a single">
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <h2>Wiki2</h2>
+    <a href="../index.html">Main Page</a>
+    <a href="../article.html">Random Page</a>
+    <a href="../index.html#categories">Categories</a>
+    <hr>
+    <h3>WikiTube</h3>
+    <a href="../wiki2ube/">Video Index</a>
+  </div>
+  <div class="content">
+    <h1>UnionFS</h1>
+    <p><b>UnionFS</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+    <p>Unionfs is a filesystem service for Linux, FreeBSD and NetBSD which implements a union mount for other file systems. It allows files and directories of separate file systems, known as branches, to be transparently overlaid, forming a single coherent file system. Contents of directories which have the same path within the merged branches will be seen together in a single merged directory, within the new, virtual filesystem.</p>
+
+    <hr>
+    <h2>Background</h2>
+    <p>Unionfs is a filesystem service for Linux , FreeBSD and NetBSD which implements a union mount for other file systems . It allows files and directories of separate file systems, known as branches, to be transparently overlaid, forming a single coherent file system. Contents of directories which have the same path within the merged branches will be seen together in a single merged directory, within the new, virtual filesystem. When mounting branches, the priority of one branch over the other is specified. So when both branches contain a file with the same name, one gets priority over the other. The different branches may be either read-only or read/write file systems, so that writes to the virtual, merged copy are directed to a specific real file system. This allows a file system to appear as writable, but without actually allowing writes to change the file system, also known as copy-on-write . This may be desirable when the media is physically read-only, such as in the case of Live CDs . Unionfs was originally developed by Erez Zadok and his team at Stony Brook University .</p>
+    <hr>
+    <h2>Uses</h2>
+    <p>In Knoppix , a union between the file system on the CD-ROM or DVD and a file system contained in an image file called knoppix.img (knoppix-data.img for Knoppix 7) on a writable drive (such as a USB memory stick ) can be made, where the writable drive has priority over the read-only filesystem. This allows the user to change any of the files on the system, with the new file stored in the image and transparently used instead of the one on the CD. Unionfs can also be used to create a single common template for a number of file systems, or for security reasons. It is sometimes used as an ad hoc snapshotting system. Docker uses file systems inspired by Unionfs, such as Aufs , to layer Docker images. As actions are done to a base image, layers are created and documented, such that each layer fully describes how to recreate an action. This strategy enables Docker&#x27;s lightweight images, as only layer updates need to be propagated (compared to full VMs, for example). UbuntuLTSP , the Linux Terminal Server Project implementation for Ubuntu, uses Unionfs when PXE booting thin or thick clients.</p>
+    <hr>
+    <h2>Other implementations</h2>
+    <p>Unionfs for Linux has two versions. Version 1.x is a standalone one that can be built as a module. Version 2.x is a newer, redesigned, and reimplemented one. aufs is an alternative version of unionfs. overlayfs written by Miklos Szeredi has been used in OpenWrt and considered by Ubuntu and has been merged into the mainline Linux kernel on 26 October 2014 after many years of development and discussion for version 3.18 of the kernel. unionfs-fuse is an independent project, implemented as a user space filesystem program, instead of a kernel module or patch. Like Unionfs, it supports copy-on-write and read-only or read–write branches. The Plan 9 from Bell Labs operating system uses union mounts extensively to build custom namespaces per user or processes. Union mounts have also been available in BSD since at least 1995. The GNU Hurd has an implementation of Unionfs. As of January 2008, it works, but results in a read-only mount-point. mhddfs works like Unionfs but permits balancing files over drives with the most free space available. It is implemented as a user space filesystem. mergerfs is a FUSE based union filesystem which offers multiple policies for accessing and writing files as well as other advanced features (xattrs, managing mixed RO and RW drives, link CoW, etc.). Sun Microsystems introduced the first implementation of a stacked, layered file system with copy-on-write, w</p>
+    <hr>
+    <h2>See also</h2>
+    <ul>
+      <li><a href="Master_of_Pharmacy.html">Master of Pharmacy</a></li>
+      <li><a href="Dead_Camel_Mountains.html">Dead Camel Mountains</a></li>
+      <li><a href="Donovan_Catholic_High_School.html">Donovan Catholic High School</a></li>
+      <li><a href="Anna_L_Fisher.html">Anna L. Fisher</a></li>
+      <li><a href="Para_Nordic_skiing.html">Para Nordic skiing</a></li>
+    </ul>
+    <hr>
+    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/UnionFS">Wikimedia article</a></small></p>
+    <p><i>Last edited: December 25, 2026</i></p>
+  </div>
+</div>
+</body>
+</html>
