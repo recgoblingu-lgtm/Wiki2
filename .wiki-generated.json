@@ -212928,13 +212928,26 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Crato%2C_Cear%C3%A1",
       "generated_at": "2026-12-23T15:51:35+00:00"
+    },
+    {
+      "title": "Schiedam",
+      "filename": "Schiedam.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Schiedam",
+      "generated_at": "2026-12-25T00:28:13+00:00"
+    },
+    {
+      "title": "Montebello, New York",
+      "filename": "Montebello_New_York.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Montebello%2C_New_York",
+      "generated_at": "2026-12-25T00:28:43+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4e2a42524c2a3a044e3846304656440454044e48322e3a2a4003064e2a42524c2a3a044e3846304656440454044e48322e3a2a4001251601dcbfdcbfdcc5dcbfdcbfdcbfdcc5dc0a|4068104",
-    "Category:Indie games": "page|3846483250465644040992543a30324604362a42320994011901dc18|83288825",
-    "Category:Video game franchises": "page|422a4c3a4604482a4c505a010f01dcc1dc08|442588",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640",
+    "Category:Arcade video games": "page|4e504c32325004343a363850324c040f05040f0403064e504c32325004343a363850324c043a3a3a0736040f044430043a42482a2e5001251401dcc0dcbbdcc0dcbfdcdcdcc0dc09|3696908",
+    "Category:Indie games": "page|40525046040992543a30324604362a42320994011501dc14|85086772",
+    "Category:Video game franchises": "page|562a4c3a46562a4c32010d01e0c2e007|1304812",
     "Category:Horror video games": "page|423a442a0450383204384640404656324c011501dcbedc0b|70826811"
   }
 }
