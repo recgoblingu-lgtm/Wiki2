@@ -216442,13 +216442,20 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Monticello%2C_Louisiana",
       "generated_at": "2026-12-25T10:33:11+00:00"
+    },
+    {
+      "title": "Leopold Godowsky",
+      "filename": "Leopold_Godowsky.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Leopold_Godowsky",
+      "generated_at": "2026-12-26T03:24:31+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4446542a040f5397010a01dc09|80554221",
-    "Category:Video game franchises": "page|34050e0f0304364c2a443004484c3a58040992543a30324604362a4232044e324c3a324e099401250501dcc3dcc1dc1b|27378181",
-    "Category:Indie games": "page|2a422a44302a04503832042a3054324450524c324c011901dcbcdc0d|78204285",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788"
+    "Category:Arcade video games": "page|48464448463e46010b01dc0a|1383944",
+    "Category:Video game franchises": "page|38524450324c030650383238524450324c011401dcc0dcc4dc09|22437036",
+    "Category:Indie games": "page|2c404646302c464c443204484e58011201dcbcdcdcdc|77294697",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640",
+    "Category:Horror video games": "page|423a442a0450383204384640404656324c011501dcbedc0b|70826811"
   }
 }

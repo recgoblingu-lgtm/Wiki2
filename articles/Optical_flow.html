@@ -1,65 +1,66 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Optical flow - Wiki2</title>
-  <meta name="description" content="Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent v">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Optical_flow.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="Optical flow - Wiki2">
-  <meta property="og:description" content="Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent v">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Optical_flow.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/55/Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Optical flow - Wiki2">
-  <meta name="twitter:description" content="Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent v">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/5/55/Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>Optical flow - Wiki2</title>
+<meta content="Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent v" name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Optical_flow.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="Optical flow" property="og:title"/>
+<meta content="Optical flow is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Optical_flow.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/5/55/Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Optical flow" name="twitter:title"/>
+<meta content="Optical flow is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/5/55/Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>Optical flow</h1>
-    <p><b>Optical flow</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent velocities of movement of brightness pattern in an image.</p>
-    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original" alt="Optical flow"><figcaption>Related Wikimedia image</figcaption></figure>
-    <figure class="article-image"><img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Optical_flow_example_v2.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Optical flow example v2.png"><figcaption>Related Wikimedia image</figcaption></figure>
-    <figure class="article-image"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Opticfloweg.png/960px-Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Opticfloweg.png"><figcaption>Related Wikimedia image</figcaption></figure>
-    <hr>
-    <h2>Background</h2>
-    <p>Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent velocities of movement of brightness pattern in an image. The concept of optic flow has roots as far back as Euclid &#x27;s Optics , but its modern formulation arose from Second World War research into pilot vision during landing. Several researchers arrived at the idea independently; James J. Gibson gave it its most influential treatment, publishing his theory in 1947 and created the term &quot;optic flow&quot; in 1950. The term optical flow is also used by roboticists, encompassing related techniques from image processing and control of navigation including motion detection , object segmentation , time-to-contact information, focus of expansion calculations, luminance, motion compensated encoding, and stereo disparity measurement.</p>
-    <hr>
-    <h2>Estimation</h2>
-    <p>Optical flow can be estimated in a number of ways. Broadly, optical flow estimation approaches can be divided into machine learning based models (sometimes called data-driven models), classical models (sometimes called knowledge-driven models) which do not use machine learning and hybrid models which use aspects of both learning based models and classical models.</p>
-    <hr>
-    <h2>Classical models</h2>
-    <p>Many classical models use the intuitive assumption of brightness constancy ; that even if a point moves between frames, its brightness stays constant. To formalise this intuitive assumption, consider two consecutive frames from a video sequence, with intensity , where refer to pixel coordinates and refers to time. In this case, the brightness constancy constraint is where is the displacement vector between a point in the first frame and the corresponding point in the second frame. By itself, the brightness constancy constraint cannot be solved for and at each pixel, since there is only one equation and two unknowns. This is known as the aperture problem . Therefore, additional constraints must be imposed to estimate the flow field. Perhaps the most natural approach to addressing the aperture problem is to apply a smoothness constraint or a regularization constraint to the flow field. One can combine both of these constraints to formulate estimating optical flow as an optimization problem , where the goal is to minimize the cost function of the form, where is the extent of the images , is the gradient operator, is a constant, and is a loss function . This optimisation problem is difficult to solve owing to its non-linearity. To address this issue, one can use a variational approach and linearise the brightness constancy constraint using a first order Taylor series approximation.</p>
-    <hr>
-    <h2>Learning-based models</h2>
-    <p>Instead of seeking to model optical flow directly, one can train a machine learning system to estimate optical flow. Since 2015, when FlowNet was proposed, learning based models have been applied to optical flow and have gained prominence. Initially, these approaches were based on Convolutional Neural Networks arranged in a U-Net architecture, often utilizing encoder-decoder or feature pyramid structures, such as PWC-Net, which integrated cost volumes (a 4D tensor representing the matching costs between all pairs of pixels in two feature maps) and warping (the process of spatially transforming one image based on a predicted flow field) to refine flow estimates across multiple scales. However, with the advent of transformer architecture in 2017, transformer based models have gained prominence. A significant shift occurred with the introduction of RAFT (Recurrent All-Pairs Field Transforms), which replaced coarse-to-fine pyramids with a single GRU -based state that iteratively updates the flow field. By maintaining a constant feature resolution at 1/8 of the input, RAFT significantly improved the preservation of fine details and robustness to fast motion compared to previous bottleneck-heavy designs, influencing a wide range of subsequent models that adopt similar iterative update mechanisms. However, the all-pairs correlation used in such models is computationally expensive; for</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Warning_Forever.html">Warning Forever</a></li>
-      <li><a href="Lestock_Saskatchewan.html">Lestock, Saskatchewan</a></li>
-      <li><a href="The_Death_of_Klinghoffer.html">The Death of Klinghoffer</a></li>
-      <li><a href="Chikungunya.html">Chikungunya</a></li>
-      <li><a href="Qasim_Mitchell.html">Qasim Mitchell</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Optical_flow">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 25, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>Optical flow</h1>
+<p><b>Optical flow</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent velocities of movement of brightness pattern in an image.</p>
+<figure class="article-image"><img alt="Optical flow" src="https://upload.wikimedia.org/wikipedia/commons/5/55/Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original"/><figcaption>Related Wikimedia image</figcaption></figure>
+<figure class="article-image"><img alt="Optical flow example v2.png" src="https://upload.wikimedia.org/wikipedia/commons/1/10/Optical_flow_example_v2.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled"/><figcaption>Related Wikimedia image</figcaption></figure>
+<figure class="article-image"><img alt="Opticfloweg.png" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Opticfloweg.png/960px-Opticfloweg.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail"/><figcaption>Related Wikimedia image</figcaption></figure>
+<hr/>
+<h2>Background</h2>
+<p>Optical flow or optic flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene caused by the relative motion between an observer and a scene. Optical flow can also be defined as the distribution of apparent velocities of movement of brightness pattern in an image. The concept of optic flow has roots as far back as Euclid 's Optics , but its modern formulation arose from Second World War research into pilot vision during landing. Several researchers arrived at the idea independently; James J. Gibson gave it its most influential treatment, publishing his theory in 1947 and created the term "optic flow" in 1950. The term optical flow is also used by roboticists, encompassing related techniques from image processing and control of navigation including motion detection , object segmentation , time-to-contact information, focus of expansion calculations, luminance, motion compensated encoding, and stereo disparity measurement.</p>
+<hr/>
+<h2>Estimation</h2>
+<p>Optical flow can be estimated in a number of ways. Broadly, optical flow estimation approaches can be divided into machine learning based models (sometimes called data-driven models), classical models (sometimes called knowledge-driven models) which do not use machine learning and hybrid models which use aspects of both learning based models and classical models.</p>
+<hr/>
+<h2>Classical models</h2>
+<p>Many classical models use the intuitive assumption of brightness constancy ; that even if a point moves between frames, its brightness stays constant. To formalise this intuitive assumption, consider two consecutive frames from a video sequence, with intensity , where refer to pixel coordinates and refers to time. In this case, the brightness constancy constraint is where is the displacement vector between a point in the first frame and the corresponding point in the second frame. By itself, the brightness constancy constraint cannot be solved for and at each pixel, since there is only one equation and two unknowns. This is known as the aperture problem . Therefore, additional constraints must be imposed to estimate the flow field. Perhaps the most natural approach to addressing the aperture problem is to apply a smoothness constraint or a regularization constraint to the flow field. One can combine both of these constraints to formulate estimating optical flow as an optimization problem , where the goal is to minimize the cost function of the form, where is the extent of the images , is the gradient operator, is a constant, and is a loss function . This optimisation problem is difficult to solve owing to its non-linearity. To address this issue, one can use a variational approach and linearise the brightness constancy constraint using a first order Taylor series approximation.</p>
+<hr/>
+<h2>Learning-based models</h2>
+<p>Instead of seeking to model optical flow directly, one can train a machine learning system to estimate optical flow. Since 2015, when FlowNet was proposed, learning based models have been applied to optical flow and have gained prominence. Initially, these approaches were based on Convolutional Neural Networks arranged in a U-Net architecture, often utilizing encoder-decoder or feature pyramid structures, such as PWC-Net, which integrated cost volumes (a 4D tensor representing the matching costs between all pairs of pixels in two feature maps) and warping (the process of spatially transforming one image based on a predicted flow field) to refine flow estimates across multiple scales. However, with the advent of transformer architecture in 2017, transformer based models have gained prominence. A significant shift occurred with the introduction of RAFT (Recurrent All-Pairs Field Transforms), which replaced coarse-to-fine pyramids with a single GRU -based state that iteratively updates the flow field. By maintaining a constant feature resolution at 1/8 of the input, RAFT significantly improved the preservation of fine details and robustness to fast motion compared to previous bottleneck-heavy designs, influencing a wide range of subsequent models that adopt similar iterative update mechanisms. However, the all-pairs correlation used in such models is computationally expensive; for</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Warning_Forever.html">Warning Forever</a></li>
+<li><a href="Lestock_Saskatchewan.html">Lestock, Saskatchewan</a></li>
+<li><a href="The_Death_of_Klinghoffer.html">The Death of Klinghoffer</a></li>
+<li><a href="Chikungunya.html">Chikungunya</a></li>
+<li><a href="Qasim_Mitchell.html">Qasim Mitchell</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Optical_flow">Wikimedia article</a></small></p>
+<p><i>Last edited: December 25, 2026</i></p>
+</div>
 </div>
 </body>
 </html>

@@ -1,63 +1,63 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Longitudinal redundancy check - Wiki2</title>
-  <meta name="description" content="In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check, is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission ">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Longitudinal_redundancy_check.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="Longitudinal redundancy check - Wiki2">
-  <meta property="og:description" content="In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check, is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission ">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Longitudinal_redundancy_check.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Longitudinal redundancy check - Wiki2">
-  <meta name="twitter:description" content="In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check, is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission ">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>Longitudinal redundancy check - Wiki2</title>
+<meta content="In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check, is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission " name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/Longitudinal_redundancy_check.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="Longitudinal redundancy check" property="og:title"/>
+<meta content="Longitudinal redundancy check is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/Longitudinal_redundancy_check.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Longitudinal redundancy check" name="twitter:title"/>
+<meta content="Longitudinal redundancy check is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>Longitudinal redundancy check</h1>
-    <p><b>Longitudinal redundancy check</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check, is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission blocks, to which the additional check data is added.</p>
-
-    <hr>
-    <h2>Background</h2>
-    <p>In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check , is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission blocks , to which the additional check data is added. The term usually applies to a single parity bit per bit stream, calculated independently of all the other bit streams ( BIP-8 ). This &quot;extra&quot; LRC word at the end of a block of data is very similar to checksum and cyclic redundancy check (CRC).</p>
-    <hr>
-    <h2>Optimal rectangular code</h2>
-    <p>While simple longitudinal parity can only detect errors, it can be combined with additional error-control coding, such as a transverse redundancy check (TRC), to correct errors. The transverse redundancy check is stored on a dedicated &quot;parity track&quot;. Whenever any single-bit error occurs in a transmission block of data, such two-dimensional parity checking, or &quot;two-coordinate parity checking&quot;, enables the receiver to use the TRC to detect which byte the error occurred in, and the LRC to detect exactly which track the error occurred in, to discover exactly which bit is in error, and then correct that bit by flipping it.</p>
-    <hr>
-    <h2>Pseudocode</h2>
-    <p>International standard ISO 1155 states that a longitudinal redundancy check for a sequence of bytes may be computed in software by the following algorithm: which can be expressed as &quot;the 8-bit two&#x27;s-complement value of the sum of all bytes modulo 2&quot; ( x AND 0xFF is equivalent to x MOD 2 ).</p>
-    <hr>
-    <h2>Other forms</h2>
-    <p>Many protocols use an XOR-based longitudinal redundancy check byte (often called block check character or BCC), including the serial line interface protocol (SLIP, not to be confused with the later and well-known Serial Line Internet Protocol ), the IEC 62056 -21 standard for electrical-meter reading, smart cards as defined in ISO/IEC 7816 , and the ACCESS.bus protocol. An 8-bit LRC such as this is equivalent to a cyclic redundancy check using the polynomial x + 1, but the independence of the bit streams is less clear when looked at in that way.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Gerald_Amirault.html">Gerald Amirault</a></li>
-      <li><a href="Liberalism_in_Austria.html">Liberalism in Austria</a></li>
-      <li><a href="Earl_of_Ely.html">Earl of Ely</a></li>
-      <li><a href="Two_suiter.html">Two suiter</a></li>
-      <li><a href="Kanye_West.html">Kanye West</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Longitudinal_redundancy_check">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 25, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>Longitudinal redundancy check</h1>
+<p><b>Longitudinal redundancy check</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check, is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission blocks, to which the additional check data is added.</p>
+<hr/>
+<h2>Background</h2>
+<p>In telecommunication, a longitudinal redundancy check (LRC), or horizontal redundancy check , is a form of redundancy check that is applied independently to each of a parallel group of bit streams. The data must be divided into transmission blocks , to which the additional check data is added. The term usually applies to a single parity bit per bit stream, calculated independently of all the other bit streams ( BIP-8 ). This "extra" LRC word at the end of a block of data is very similar to checksum and cyclic redundancy check (CRC).</p>
+<hr/>
+<h2>Optimal rectangular code</h2>
+<p>While simple longitudinal parity can only detect errors, it can be combined with additional error-control coding, such as a transverse redundancy check (TRC), to correct errors. The transverse redundancy check is stored on a dedicated "parity track". Whenever any single-bit error occurs in a transmission block of data, such two-dimensional parity checking, or "two-coordinate parity checking", enables the receiver to use the TRC to detect which byte the error occurred in, and the LRC to detect exactly which track the error occurred in, to discover exactly which bit is in error, and then correct that bit by flipping it.</p>
+<hr/>
+<h2>Pseudocode</h2>
+<p>International standard ISO 1155 states that a longitudinal redundancy check for a sequence of bytes may be computed in software by the following algorithm: which can be expressed as "the 8-bit two's-complement value of the sum of all bytes modulo 2" ( x AND 0xFF is equivalent to x MOD 2 ).</p>
+<hr/>
+<h2>Other forms</h2>
+<p>Many protocols use an XOR-based longitudinal redundancy check byte (often called block check character or BCC), including the serial line interface protocol (SLIP, not to be confused with the later and well-known Serial Line Internet Protocol ), the IEC 62056 -21 standard for electrical-meter reading, smart cards as defined in ISO/IEC 7816 , and the ACCESS.bus protocol. An 8-bit LRC such as this is equivalent to a cyclic redundancy check using the polynomial x + 1, but the independence of the bit streams is less clear when looked at in that way.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Gerald_Amirault.html">Gerald Amirault</a></li>
+<li><a href="Liberalism_in_Austria.html">Liberalism in Austria</a></li>
+<li><a href="Earl_of_Ely.html">Earl of Ely</a></li>
+<li><a href="Two_suiter.html">Two suiter</a></li>
+<li><a href="Kanye_West.html">Kanye West</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/Longitudinal_redundancy_check">Wikimedia article</a></small></p>
+<p><i>Last edited: December 25, 2026</i></p>
+</div>
 </div>
 </body>
 </html>

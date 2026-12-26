@@ -1,63 +1,63 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>YEnc - Wiki2</title>
-  <meta name="description" content="yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail. It reduces the overhead over previous US-ASCII-based encoding methods by using an 8-bit encoding method. yEnc&#x27;s overhead is often as">
-  <link rel="canonical" href="https://recgoblingu-lgtm.github.io/Wiki2/articles/YEnc.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Wiki2">
-  <meta property="og:title" content="YEnc - Wiki2">
-  <meta property="og:description" content="yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail. It reduces the overhead over previous US-ASCII-based encoding methods by using an 8-bit encoding method. yEnc&#x27;s overhead is often as">
-  <meta property="og:url" content="https://recgoblingu-lgtm.github.io/Wiki2/articles/YEnc.html">
-  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="YEnc - Wiki2">
-  <meta name="twitter:description" content="yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail. It reduces the overhead over previous US-ASCII-based encoding methods by using an 8-bit encoding method. yEnc&#x27;s overhead is often as">
-  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png">
-  <link rel="stylesheet" href="../style.css">
+<meta charset="utf-8"/>
+<title>YEnc - Wiki2</title>
+<meta content="yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail. It reduces the overhead over previous US-ASCII-based encoding methods by using an 8-bit encoding method. yEnc's overhead is often as" name="description"/>
+<link href="https://recgoblingu-lgtm.github.io/Wiki2/articles/YEnc.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Wiki2" property="og:site_name"/>
+<meta content="YEnc" property="og:title"/>
+<meta content="YEnc is an encyclopedia entry in the Wikimedia discovery collection." property="og:description"/>
+<meta content="https://recgoblingu-lgtm.github.io/Wiki2/articles/YEnc.html" property="og:url"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="YEnc" name="twitter:title"/>
+<meta content="YEnc is an encyclopedia entry in the Wikimedia discovery collection." name="twitter:description"/>
+<meta content="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/512px-Wikipedia-logo-v2.svg.png" name="twitter:image"/>
+<link href="../style.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="container">
-  <div class="sidebar">
-    <h2>Wiki2</h2>
-    <a href="../index.html">Main Page</a>
-    <a href="../article.html">Random Page</a>
-    <a href="../index.html#categories">Categories</a>
-    <hr>
-    <h3>WikiTube</h3>
-    <a href="../wiki2ube/">Video Index</a>
-  </div>
-  <div class="content">
-    <h1>YEnc</h1>
-    <p><b>YEnc</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
-    <p>yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail. It reduces the overhead over previous US-ASCII-based encoding methods by using an 8-bit encoding method. yEnc&#x27;s overhead is often as little as 1–2%, compared to 33–40% overhead for 6-bit encoding methods like uuencode and Base64. yEnc was initially developed by Jürgen Helbing, and its first release was early 2001. By 2003 yEnc became the de facto standard encoding system for binary files on Usenet. The name yEncode is a wordplay on &quot;Why encode?&quot;, since the idea is to only encode characters if it is absolutely required to adhere to the message format standard.</p>
-
-    <hr>
-    <h2>Background</h2>
-    <p>yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail . It reduces the overhead over previous US-ASCII -based encoding methods by using an 8-bit encoding method. yEnc&#x27;s overhead is often (if each byte value appears approximately with the same frequency on average) as little as 1–2%, compared to 33–40% overhead for 6-bit encoding methods like uuencode and Base64 . yEnc was initially developed by Jürgen Helbing, and its first release was early 2001. By 2003 yEnc became the de facto standard encoding system for binary files on Usenet. The name yEncode is a wordplay on &quot;Why encode?&quot; , since the idea is to only encode characters if it is absolutely required to adhere to the message format standard.</p>
-    <hr>
-    <h2>How yEnc works</h2>
-    <p>Usenet and email message bodies were intended to contain only ASCII characters ( RFC 822 or RFC 2822 ). Most competing encodings represent binary files by converting them into printable ASCII characters, because the range of printable ASCII characters is supported by most operating systems. However, since this reduces the available character set considerably, there is significant overhead (wasted bandwidth) over 8bit-byte networks. For example, in uuencode and Base64, three bytes of data are encoded into four printable ASCII characters, which equals four bytes, a 33% overhead (not including the overhead from headers). yEnc uses one character (one byte) to represent one byte of the file, with a few exceptions. yEnc assumes that binary data mostly can be transmitted through Usenet and email. Therefore, 252 of the 256 possible bytes are passed through unencoded as a single byte, whether that result is a printable ASCII character or not. Only NUL , LF , CR , and = are escaped . LF and CR are escaped because the RFCs that define Internet messages still require that carriage returns and line feeds have special meaning in a mail message. = is the escape character, so it itself is escaped. NUL is also escaped because of problems handling null characters in common code, although as an optimization yEnc adds 42 to every source byte so that, not uncommon, long stretches of zero bytes do n</p>
-    <hr>
-    <h2>Problems</h2>
-    <p>Many programmers and news admins have outlined the weaknesses of yEnc. It suffers from many of the same flaws as uuencode does, a number of which had already been solved years before by MIME (which addressed the same flaws in uuencode). For example, yEnc requires the strings &quot;=ybegin&quot; and &quot;=yend&quot; to be placed around the encoded file in the message body. Although this is an improvement over uuencode&#x27;s &quot;begin&quot; and &quot;end&quot;, which occur more frequently in normal text, message readers can still encounter the strings outside of attachments (most frequently in discussions about yEnc itself). yEnc and uuencode also attempt to reassemble files split into multiple messages by using the subject line, which is unreliable.</p>
-    <hr>
-    <h2>yEncode adoption</h2>
-    <p>The yEncode draft proposal document was made available on 31 July 2001. A reference encoder and decoder was included in the MyNews 1.9 freeware version in November that year. yDec, a freeware win32 decoder came on 14 November 2001. On 21 March 2002, Agent supported yEnc with version 1.91. Due to feedback of Juergen Helbing, the release was postponed by one week. A couple of days after the release Helbing wrote that Forté implemented yEnc in the best way imaginable . Stuffit Deluxe added yEnc support with version 8.0 in 2003. PowerArchiver 9.2 added yEnc support in May 2005.</p>
-    <hr>
-    <h2>See also</h2>
-    <ul>
-      <li><a href="Peter_Vallone_Sr.html">Peter Vallone Sr.</a></li>
-      <li><a href="Newlands_Wellington.html">Newlands, Wellington</a></li>
-      <li><a href="Peter_Gregson_engineer.html">Peter Gregson (engineer)</a></li>
-      <li><a href="M_Bison.html">M. Bison</a></li>
-      <li><a href="Siliguri.html">Siliguri</a></li>
-    </ul>
-    <hr>
-    <p><small>Source reference: <a href="https://en.wikipedia.org/wiki/YEnc">Wikimedia article</a></small></p>
-    <p><i>Last edited: December 25, 2026</i></p>
-  </div>
+<div class="sidebar">
+<h2>Wiki2</h2>
+<a href="../index.html">Main Page</a>
+<a href="../article.html">Random Page</a>
+<a href="../index.html#categories">Categories</a>
+<hr/>
+<h3>WikiTube</h3>
+<a href="../wiki2ube/">Video Index</a>
+</div>
+<div class="content">
+<h1>YEnc</h1>
+<p><b>YEnc</b> is an encyclopedia entry in the <b>Wikimedia discovery</b> collection.</p>
+<p>yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail. It reduces the overhead over previous US-ASCII-based encoding methods by using an 8-bit encoding method. yEnc's overhead is often as little as 1–2%, compared to 33–40% overhead for 6-bit encoding methods like uuencode and Base64. yEnc was initially developed by Jürgen Helbing, and its first release was early 2001. By 2003 yEnc became the de facto standard encoding system for binary files on Usenet. The name yEncode is a wordplay on "Why encode?", since the idea is to only encode characters if it is absolutely required to adhere to the message format standard.</p>
+<hr/>
+<h2>Background</h2>
+<p>yEnc is a binary-to-text encoding scheme for transferring binary files in messages on Usenet or via e-mail . It reduces the overhead over previous US-ASCII -based encoding methods by using an 8-bit encoding method. yEnc's overhead is often (if each byte value appears approximately with the same frequency on average) as little as 1–2%, compared to 33–40% overhead for 6-bit encoding methods like uuencode and Base64 . yEnc was initially developed by Jürgen Helbing, and its first release was early 2001. By 2003 yEnc became the de facto standard encoding system for binary files on Usenet. The name yEncode is a wordplay on "Why encode?" , since the idea is to only encode characters if it is absolutely required to adhere to the message format standard.</p>
+<hr/>
+<h2>How yEnc works</h2>
+<p>Usenet and email message bodies were intended to contain only ASCII characters ( RFC 822 or RFC 2822 ). Most competing encodings represent binary files by converting them into printable ASCII characters, because the range of printable ASCII characters is supported by most operating systems. However, since this reduces the available character set considerably, there is significant overhead (wasted bandwidth) over 8bit-byte networks. For example, in uuencode and Base64, three bytes of data are encoded into four printable ASCII characters, which equals four bytes, a 33% overhead (not including the overhead from headers). yEnc uses one character (one byte) to represent one byte of the file, with a few exceptions. yEnc assumes that binary data mostly can be transmitted through Usenet and email. Therefore, 252 of the 256 possible bytes are passed through unencoded as a single byte, whether that result is a printable ASCII character or not. Only NUL , LF , CR , and = are escaped . LF and CR are escaped because the RFCs that define Internet messages still require that carriage returns and line feeds have special meaning in a mail message. = is the escape character, so it itself is escaped. NUL is also escaped because of problems handling null characters in common code, although as an optimization yEnc adds 42 to every source byte so that, not uncommon, long stretches of zero bytes do n</p>
+<hr/>
+<h2>Problems</h2>
+<p>Many programmers and news admins have outlined the weaknesses of yEnc. It suffers from many of the same flaws as uuencode does, a number of which had already been solved years before by MIME (which addressed the same flaws in uuencode). For example, yEnc requires the strings "=ybegin" and "=yend" to be placed around the encoded file in the message body. Although this is an improvement over uuencode's "begin" and "end", which occur more frequently in normal text, message readers can still encounter the strings outside of attachments (most frequently in discussions about yEnc itself). yEnc and uuencode also attempt to reassemble files split into multiple messages by using the subject line, which is unreliable.</p>
+<hr/>
+<h2>yEncode adoption</h2>
+<p>The yEncode draft proposal document was made available on 31 July 2001. A reference encoder and decoder was included in the MyNews 1.9 freeware version in November that year. yDec, a freeware win32 decoder came on 14 November 2001. On 21 March 2002, Agent supported yEnc with version 1.91. Due to feedback of Juergen Helbing, the release was postponed by one week. A couple of days after the release Helbing wrote that Forté implemented yEnc in the best way imaginable . Stuffit Deluxe added yEnc support with version 8.0 in 2003. PowerArchiver 9.2 added yEnc support in May 2005.</p>
+<hr/>
+<h2>See also</h2>
+<ul>
+<li><a href="Peter_Vallone_Sr.html">Peter Vallone Sr.</a></li>
+<li><a href="Newlands_Wellington.html">Newlands, Wellington</a></li>
+<li><a href="Peter_Gregson_engineer.html">Peter Gregson (engineer)</a></li>
+<li><a href="M_Bison.html">M. Bison</a></li>
+<li><a href="Siliguri.html">Siliguri</a></li>
+</ul>
+<hr/>
+<p><small>Source reference: <a href="https://en.wikipedia.org/wiki/YEnc">Wikimedia article</a></small></p>
+<p><i>Last edited: December 25, 2026</i></p>
+</div>
 </div>
 </body>
 </html>
