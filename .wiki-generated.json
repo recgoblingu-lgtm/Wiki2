@@ -216470,11 +216470,22 @@
       "category": "Sandbox games",
       "source": "https://en.wikipedia.org/wiki/Space_Engineers_2",
       "generated_at": "2026-12-27T16:33:37+00:00"
+    },
+    {
+      "title": "Ferdinand von Hochstetter",
+      "filename": "Ferdinand_von_Hochstetter.html",
+      "category": "Wikimedia discovery",
+      "source": "https://en.wikipedia.org/wiki/Ferdinand_von_Hochstetter",
+      "generated_at": "2026-12-27T20:57:35+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|4e504c32325004343a363850324c040f05040f0403064e504c32325004343a363850324c043a3a3a0736040f044430043a42482a2e5001251401dcc0dcbbdcc0dcbfdcdcdcc0dc09|3696908",
-    "Category:Video game franchises": "page|38524450324c030650383238524450324c011401dcc0dcc4dc09|22437036",
-    "Category:Indie games": "page|2e382a464e044c322c464c44011001dcc1dc09|42525640"
+    "Category:Arcade video games": "page|502a502a3e2a32075a042c3a3604343a363850324c011801dcbedcc3dc0a|83887600",
+    "Category:Video game franchises": "page|422a4c3a4604482a4c505a010f01dcc1dc08|442588",
+    "Category:Indie games": "page|2e4c464e4e2e463032010d01dcc2dc07|53079391",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788",
+    "Category:Horror video games": "page|4232504c46040f53b7040992543a30324604362a42320994011801dc17|23994263",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
   }
 }
