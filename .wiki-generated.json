@@ -216498,10 +216498,33 @@
       "category": "Classic games",
       "source": "https://en.wikipedia.org/wiki/Dolphin_(emulator)",
       "generated_at": "2026-12-30T02:54:30+00:00"
+    },
+    {
+      "title": "Video game creation system",
+      "filename": "Video_game_creation_system.html",
+      "category": "Game engines",
+      "source": "https://en.wikipedia.org/wiki/Video_game_creation_system",
+      "generated_at": "2026-12-30T17:31:20+00:00"
+    },
+    {
+      "title": "Video game physics",
+      "filename": "Video_game_physics.html",
+      "category": "Game engines",
+      "source": "https://en.wikipedia.org/wiki/Video_game_physics",
+      "generated_at": "2026-12-30T17:31:32+00:00"
+    },
+    {
+      "title": "Video game engine",
+      "filename": "Video_game_engine.html",
+      "category": "Game engines",
+      "source": "https://en.wikipedia.org/wiki/Video_game_engine",
+      "generated_at": "2026-12-30T17:31:35+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|325446402a4430010b01dc0a|45697458",
-    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788"
+    "Category:Indie games": "page|3a4c46440444324e50010d01dcc2dc07|83915443",
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788",
+    "Category:Horror video games": "page|423a442a0450383204384640404656324c011501dcbedc0b|70826811",
+    "Category:Video game franchises": "page|38524450324c030650383238524450324c011401dcc0dcc4dc09|22437036"
   }
 }
