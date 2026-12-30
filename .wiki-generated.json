@@ -216491,13 +216491,17 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Adelaide_Institute",
       "generated_at": "2026-12-29T08:27:29+00:00"
+    },
+    {
+      "title": "Dolphin (emulator)",
+      "filename": "Dolphin_emulator.html",
+      "category": "Classic games",
+      "source": "https://en.wikipedia.org/wiki/Dolphin_(emulator)",
+      "generated_at": "2026-12-30T02:54:30+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Arcade video games": "page|56324040504c3a4e010c01e00b|10424209",
-    "Category:Video game franchises": "page|4e483240402e2a4e503a44360409924e324c3a324e0994011901dc18|11853705",
-    "Category:Indie games": "page|30523240050e382a443004303a4e2a4e50324c03062a043052324004382a443004303a4e2a4e50324c073604504c2a2e3e38324c01251401dcc2dcc2dcbedcc5dcc2dcc2dcbddc0b|58484262",
-    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
-    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640"
+    "Category:Indie games": "page|325446402a4430010b01dc0a|45697458",
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788"
   }
 }
