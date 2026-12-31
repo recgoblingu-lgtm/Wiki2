@@ -216526,11 +216526,22 @@
       "category": "Wikimedia discovery",
       "source": "https://en.wikipedia.org/wiki/Italian_art",
       "generated_at": "2026-12-30T22:55:22+00:00"
+    },
+    {
+      "title": "Lorelai (video game)",
+      "filename": "Lorelai_video_game.html",
+      "category": "Indie games",
+      "source": "https://en.wikipedia.org/wiki/Lorelai_(video_game)",
+      "generated_at": "2026-12-31T03:13:38+00:00"
     }
   ],
   "category_cursors": {
-    "Category:Indie games": "page|402a4446502a010a01dc09|56518890",
-    "Category:Video game franchises": "page|422a4c3a4604482a4c505a010f01dcc1dc08|442588",
-    "Category:Arcade video games": "page|2c32362a096e4e042c2a50504032011101dcc0dc09|20027149"
+    "Category:Indie games": "page|40524e500434464c04302a4c3e44324e4e011501dcbedc0b|74559947",
+    "Category:Video game franchises": "page|48402a36523204502a403206042a03062a0448402a36523204502a4032012001dcc0dcc1dcc5dcc5dcc0dc07|60814925",
+    "Category:Arcade video games": "page|2e2a403a34464c443a2a044e48323230040992543a30324604362a42320994012101dcbcdc15|6200156",
+    "Category:Video game engines": "page|4a34524e3a4644010b01dc0a|6864640",
+    "Category:Esports games": "page|482a3a443e3a4040324c040992543a30324604362a42320994011b01dc1a|779046",
+    "Category:Mobile games": "page|4e502a4c04562a4c4e0736042c2a50504032344c4644500409920f539a04543a30324604362a4232099401250801dcc2e0c1dc1d|22112788",
+    "Category:Horror video games": "page|423a442a0450383204384640404656324c011501dcbedc0b|70826811"
   }
 }
